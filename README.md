@@ -21,7 +21,7 @@ The catalogue is the product. There are no per-product subdomains, accounts, or 
 /sitemap.xml
 ```
 
-Every built page is depth 2 at most: language → product. All internal links are relative, so the same `docs/` tree works at `https://alterfo.github.io/mira/` and at `https://mira.alterfo.ru/`. Canonical and hreflang links use `https://mira.alterfo.ru`.
+Every built page is depth 2 at most: language → product. All internal links are relative. Canonical and hreflang links use `https://mira.alterfo.ru`.
 
 ## Source data
 
@@ -74,10 +74,11 @@ The shared visual language lives in `web/assets/site.css` and `web/page.html`.
 
 ## Deploy
 
-Push this repository to `alterfo/mira`. Enable GitHub Pages from the `main` branch, `/docs` folder. The build includes `docs/CNAME` for `mira.alterfo.ru`. At the DNS provider add `CNAME mira → alterfo.github.io`, then verify HTTPS and both the preview and production URLs.
+GitHub Pages serves `docs/` from `main`. The build includes `docs/CNAME` for `mira.alterfo.ru`, and the DNS record is `CNAME mira → alterfo.github.io`. HTTPS is enforced.
 
-Preview destination: `https://alterfo.github.io/mira/`  
-Production destination: `https://mira.alterfo.ru/`
+Production: `https://mira.alterfo.ru/`
+
+The `https://alterfo.github.io/mira/` preview URL redirects to production.
 
 ## Fonts
 

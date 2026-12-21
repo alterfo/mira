@@ -21,7 +21,7 @@ Mira — один статический каталог из 100 небольш�
 /sitemap.xml
 ```
 
-Все страницы имеют глубину не больше двух: язык → продукт. Внутренние ссылки относительные, поэтому одно дерево `docs/` работает и на `https://alterfo.github.io/mira/`, и на `https://mira.alterfo.ru/`. Canonical и hreflang ссылаются на `https://mira.alterfo.ru`.
+Все страницы имеют глубину не больше двух: язык → продукт. Внутренние ссылки относительные. Canonical и hreflang ссылаются на `https://mira.alterfo.ru`.
 
 ## Исходные данные
 
@@ -74,10 +74,11 @@ go run ./cmd/translate -lang tr
 
 ## Публикация
 
-Запушь репозиторий в `alterfo/mira`. Включи GitHub Pages из ветки `main`, папка `/docs`. Сборка уже содержит `docs/CNAME` для `mira.alterfo.ru`. У DNS-провайдера добавь `CNAME mira → alterfo.github.io`, затем проверь HTTPS и оба адреса.
+GitHub Pages раздаёт `docs/` из ветки `main`. В сборке есть `docs/CNAME` для `mira.alterfo.ru`; DNS-запись — `CNAME mira → alterfo.github.io`. HTTPS включён принудительно.
 
-Preview: `https://alterfo.github.io/mira/`  
 Production: `https://mira.alterfo.ru/`
+
+Preview `https://alterfo.github.io/mira/` перенаправляет на production.
 
 ## Шрифты
 
