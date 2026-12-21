@@ -1,0 +1,84 @@
+# Mira
+
+Mira is one static catalogue of 100 small, fixed-scope services.
+
+- Languages: English, Simplified Chinese, Turkish.
+- Pages: one catalogue and 100 product pages per language.
+- Design: one shared template, type scale, palette, and component set.
+- Navigation: language, then product. Categories are filters, not separate routes.
+- Price: CNY only, shown as ¥ and CNY. The order path uses Alipay.
+- Hosting: static files in `docs/`, served by GitHub Pages.
+
+The catalogue is the product. There are no per-product subdomains, accounts, or backend.
+
+## Routes
+
+```
+/                         language chooser
+/en/ /zh/ /tr/            catalogue
+/en/<slug>/ ...           product page
+/assets/                  shared CSS, JS, SVG, local fonts
+/sitemap.xml
+```
+
+Every built page is depth 2 at most: language → product. All internal links are relative, so the same `docs/` tree works at `https://alterfo.github.io/mira/` and at `https://mira.alterfo.ru/`. Canonical and hreflang links use `https://mira.alterfo.ru`.
+
+## Source data
+
+- `data/site.json` — domain, email, language records, ten category labels, three UI dictionaries.
+- `data/catalog.json` — 100 product records: `slug`, `category`, `priceCny`, `days`, `featured`.
+- `data/products.en.json` — English copy.
+- `data/products.zh.json` — Simplified Chinese copy.
+- `data/products.tr.json` — Turkish copy.
+
+All four lists use the same order. Each product has exactly three `get` lines and two `send` lines. There are ten categories with ten products each and ten featured products. `validateAll` enforces these invariants during the build.
+
+The price is stored once as an integer in `priceCny`. Pages render it as `¥299 CNY`. Do not add RUB prices and never convert RUB to CNY. Alipay is the payment rail; the site itself does not collect payment.
+
+## Build and verify
+
+Go 1.26.2, no third-party modules.
+
+```sh
+gofmt -w cmd/site/*.go cmd/translate/*.go
+go test ./...
+go vet ./...
+go run ./cmd/site -out docs
+```
+
+The build writes 304 HTML pages: the chooser, three catalogues, and 300 product pages. Tests check record counts, copy shape, translated content, generated pages, sitemap size, and that every internal link resolves.
+
+`docs/` is generated. Edit the template, styles, or source data; do not edit generated HTML by hand.
+
+## Translation utility
+
+`cmd/translate` calls the local Ollama model on ai-box over LAN. It translates ten English records per request, validates structure and slugs, and resumes from `data/.translate.<lang>.json` if interrupted.
+
+```sh
+go run ./cmd/translate -lang zh
+go run ./cmd/translate -lang tr
+```
+
+The normal build needs no network and no model. Machine translations should still get a human spot-check before publication.
+
+## Design system
+
+The shared visual language lives in `web/assets/site.css` and `web/page.html`.
+
+- Warm paper background, dark ink, one brick-red accent, dark green rules band.
+- Manrope for display and UI, Source Sans 3 for body copy, local WOFF2 files only.
+- Editorial index-card grid with tabular indexes, 1px rules, and no card chrome.
+- One type scale, spacing scale, button, chip, price block, checklist, and footer across all pages.
+- Search and category filters work without a framework. Without JavaScript, all 100 products stay visible.
+- No external CDN, tracking script, or web font request.
+
+## Deploy
+
+Push this repository to `alterfo/mira`. Enable GitHub Pages from the `main` branch, `/docs` folder. The build includes `docs/CNAME` for `mira.alterfo.ru`. At the DNS provider add `CNAME mira → alterfo.github.io`, then verify HTTPS and both the preview and production URLs.
+
+Preview destination: `https://alterfo.github.io/mira/`  
+Production destination: `https://mira.alterfo.ru/`
+
+## Fonts
+
+Manrope and Source Sans 3 are distributed under the SIL Open Font License. The WOFF2 files were copied from the existing alterfo site assets.

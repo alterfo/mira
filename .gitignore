@@ -1,0 +1,5 @@
+.DS_Store
+bin/
+*.test
+data/.translate.*.json
+data/.translate.*.fail.txt

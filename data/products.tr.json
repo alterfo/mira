@@ -1,0 +1,1402 @@
+[
+  {
+    "slug": "cv-teardown",
+    "title": "Tek pozisyon için CV analizi",
+    "summary": "Sadece kanıtlayabileceğiniz gerçekleri kullanarak tek bir pozisyon için yeniden yazılmış bir CV.",
+    "get": [
+      "DOCX ve PDF formatında iki sayfalık bir CV",
+      "Aynı pozisyon için kısa bir motivasyon mektubu",
+      "Her eksiklik belirtilen değişiklik notları"
+    ],
+    "send": [
+      "Pozisyon bağlantısı ve mevcut CV'niz",
+      "İstediğiniz rol hakkında tek cümlelik bir açıklama"
+    ]
+  },
+  {
+    "slug": "cover-letter",
+    "title": "Tek pozisyon için motivasyon mektubu",
+    "summary": "Gereksiz süslemeler olmadan geçmişinizi bu pozisyona bağlayan kısa bir mektup.",
+    "get": [
+      "En fazla 150 kelimelik bir mektup",
+      "CV'nizden iki kanıt noktası",
+      "Formlar için daha kısa bir versiyon"
+    ],
+    "send": [
+      "Pozisyon bağlantısı",
+      "CV'niz"
+    ]
+  },
+  {
+    "slug": "ats-parse-check",
+    "title": "ATS ayrıştırma kontrolü",
+    "summary": "Bir işe alım ayrıştırıcısının CV'nizden ne okuduğunu ve neyi düşürdüğünü görün.",
+    "get": [
+      "CV'nizden çıkarılan metin",
+      "Kaybolan veya bozuk alanların listesi",
+      "Düzen, tarih ve başlıklar için düzeltmeler"
+    ],
+    "send": [
+      "PDF ve DOCX formatında CV'niz",
+      "Varsa pozisyon bağlantısı"
+    ]
+  },
+  {
+    "slug": "keyword-map",
+    "title": "İlan anahtar kelime haritası",
+    "summary": "İlanın ne istediğini, CV'nizin neyi kanıtladığını ve neyin eksik olduğunu gösteren bir tablo.",
+    "get": [
+      "Gereklilik-kanıt tablosu",
+      "Net bir eksiklik listesi",
+      "Önce değiştirilecek üç satır"
+    ],
+    "send": [
+      "Pozisyon bağlantısı",
+      "Mevcut CV'niz"
+    ]
+  },
+  {
+    "slug": "linkedin-rewrite",
+    "title": "LinkedIn profil yeniden yazımı",
+    "summary": "Aslında ne yaptığınızı söyleyen bir başlık, Hakkımda bölümü ve üç deneyim bloğu.",
+    "get": [
+      "Yeni bir başlık",
+      "En fazla 180 kelimelik bir Hakkımda bölümü",
+      "Yeniden yazılmış üç deneyim bloğu"
+    ],
+    "send": [
+      "Herkese açık profil bağlantınız veya kopyalanmış metin",
+      "Bir sonraki hedeflediğiniz rol"
+    ]
+  },
+  {
+    "slug": "ats-cv-rebuild",
+    "title": "ATS uyumlu CV yeniden inşası",
+    "summary": "Tasarımlı bir CV'yi hem insanların hem de ayrıştırıcıların okuyabileceği temiz tek sütunlu bir dosyaya dönüştürme.",
+    "get": [
+      "DOCX ve PDF formatında temiz tek sütunlu bir CV",
+      "Önce-sonra ayrıştırma kontrolü",
+      "Ne kaldırdığıma dair kısa bir liste"
+    ],
+    "send": [
+      "Mevcut CV'niz",
+      "Varsa pozisyon bağlantısı"
+    ]
+  },
+  {
+    "slug": "career-switch-cv",
+    "title": "Kariyer değişikliği için CV çerçeveleme",
+    "summary": "Gerçekleri abartmadan deneyiminizi yeni bir rol için yeniden çerçeveleme.",
+    "get": [
+      "Yeni rol için yazılmış bir CV",
+      "Transfer edilebilir beceriler tablosu",
+      "Tek pozisyon için bir motivasyon mektubu"
+    ],
+    "send": [
+      "Mevcut CV'niz",
+      "Pozisyon bağlantısı ve hedef rolünüz"
+    ]
+  },
+  {
+    "slug": "bullet-pack",
+    "title": "CV madde paketi",
+    "summary": "CV'niz için, geçmişinizdeki kanıtlara bağlı on iki güçlü madde.",
+    "get": [
+      "On iki madde varyantı",
+      "Önce-sonra örnekler",
+      "Kısa bir kanıt kontrol listesi"
+    ],
+    "send": [
+      "CV'niz ve hedef rol",
+      "Yönettiğiniz veya oluşturduğunuz konulara dair notlar"
+    ]
+  },
+  {
+    "slug": "star-stories",
+    "title": "STAR mülakat hikaye bankası",
+    "summary": "Gerçek işinizden, iki dakikadan kısa sürede anlatılmaya hazır altı mülakat hikayesi.",
+    "get": [
+      "Altı STAR taslağı",
+      "Her biri için takip soruları",
+      "Tek sayfalık bir kılavuz"
+    ],
+    "send": [
+      "CV'niz",
+      "Pozisyon bağlantısı veya rol unvanı"
+    ]
+  },
+  {
+    "slug": "salary-email",
+    "title": "Maaş karşı teklif e-postası",
+    "summary": "Özür dilemeden bir rakam isteyen kararlı ve kibar bir yanıt.",
+    "get": [
+      "Bir karşı teklif e-postası",
+      "Kısa bir arama senaryosu",
+      "İki takip notu"
+    ],
+    "send": [
+      "Teklif detayları",
+      "Aklınızdaki rakam"
+    ]
+  },
+  {
+    "slug": "promotion-case",
+    "title": "Terfi dosyası tek sayfa",
+    "summary": "Bir sonraki seviyeniz için, gerçekten yaptığınız işlerden derlenen tek sayfalık kanıt dosyası.",
+    "get": [
+      "Tek sayfalık kanıt dosyası",
+      "Sayılar içeren etki tablosu",
+      "Değerlendiricinin sorabileceği beş soru"
+    ],
+    "send": [
+      "Son kazanımlarınız ve kanıtlarınız",
+      "Şirketinizin seviye kriterleri, eğer kamuya açıksa"
+    ]
+  },
+  {
+    "slug": "ninety-day-plan",
+    "title": "Yeni rol için 90 günlük plan",
+    "summary": "Mühendislik veya teknik bir rol için pratik ilk 90 gün planı.",
+    "get": [
+      "Tek sayfalık plan",
+      "İlk hafta kontrol listesi",
+      "Yeni yöneticinize sorulacak sorular"
+    ],
+    "send": [
+      "Rol açıklaması",
+      "Ekip hakkında zaten bildikleriniz"
+    ]
+  },
+  {
+    "slug": "takehome-review",
+    "title": "Ev ödevi incelemesi",
+    "summary": "Göndermeden önce kodlama ev ödevinizin satır satır incelemesi.",
+    "get": [
+      "Çözümünüz üzerine satır notları",
+      "Daha temiz bir uygulama taslağı",
+      "Değerlendiriciye sorulacak beş soru"
+    ],
+    "send": [
+      "Görev tanımı",
+      "Kodunuz veya depo bağlantısı"
+    ]
+  },
+  {
+    "slug": "takehome-readme",
+    "title": "Ev ödevi README düzenlemesi",
+    "summary": "Çözümünüzün nasıl çalıştırılacağını ve neden işe yaradığını gösteren net bir README.",
+    "get": [
+      "Markdown formatında kısa bir README",
+      "Çalıştırma adımları ve ödün notları",
+      "Gönderim kontrol listesi"
+    ],
+    "send": [
+      "Depo bağlantınız veya arşivi",
+      "Görev tanımı"
+    ]
+  },
+  {
+    "slug": "performance-draft",
+    "title": "Performans değerlendirmesi öz taslak",
+    "summary": "Bir sonraki döngünüz için sakin ve kanıt odaklı öz değerlendirme.",
+    "get": [
+      "400 kelimelik öz değerlendirme",
+      "Her iddia için kanıt tablosu",
+      "Bir sonraki döngü için üç hedef"
+    ],
+    "send": [
+      "Notlarınız ve sonuçlarınız",
+      "Değerlendirme şablonu"
+    ]
+  },
+  {
+    "slug": "job-search-plan",
+    "title": "30 günlük iş arama planı",
+    "summary": "Hedeflediğiniz rolleri ve gerçek kullanılabilir sürenizi karşılayan haftalık plan.",
+    "get": [
+      "Haftalık plan",
+      "Hedef listesi şablonu",
+      "Günlük kontrol listesi"
+    ],
+    "send": [
+      "Hedeflediğiniz roller",
+      "Haftada ayırabileceğiniz saatler"
+    ]
+  },
+  {
+    "slug": "interview-questions",
+    "title": "Mülakat soru paketi",
+    "summary": "Tek bir iş ilanı ve CV'nizden derlenen on iki olası soru.",
+    "get": [
+      "Neden sorulduklarıyla birlikte on iki soru",
+      "Her cevap için üç nokta",
+      "Mülakatçıya sorulacak sorular"
+    ],
+    "send": [
+      "İş ilanı bağlantısı",
+      "CV'niz"
+    ]
+  },
+  {
+    "slug": "intro-messages",
+    "title": "İlk hafta tanıtım mesajları",
+    "summary": "Yöneticiler, ekip arkadaşları ve paydaşlar için üç kısa mesaj.",
+    "get": [
+      "Ekinize tanıtım e-postası",
+      "Yöneticinize mesaj",
+      "Kısa paydaş notu"
+    ],
+    "send": [
+      "Rol ve ekip bağlamı",
+      "Odaklanmayı planladıklarınız"
+    ]
+  },
+  {
+    "slug": "portfolio-case",
+    "title": "Portfolyo vaka çalışması düzenlemesi",
+    "summary": "Tek bir projeyi sorunu, seçimleri ve sonucu açıklayan bir vaka çalışmasına dönüştürme.",
+    "get": [
+      "600 kelimelik vaka çalışması",
+      "Daha kısa 150 kelimelik versiyon",
+      "Ana ekran görüntüsü için alternatif metin"
+    ],
+    "send": [
+      "Proje hikayesi ve bağlantıları",
+      "Başvurduğunuz rol"
+    ]
+  },
+  {
+    "slug": "reference-scripts",
+    "title": "Referans senaryo paketi",
+    "summary": "Referanslarınızın sizin için faydalı ve spesifik kelimeler yazmasını kolaylaştırma.",
+    "get": [
+      "Talep e-postası",
+      "Referans için bilgilendirme sayfası",
+      "Teşekkür notu"
+    ],
+    "send": [
+      "Başvurduğunuz rol",
+      "Bahsedilmesini istediğiniz projeler"
+    ]
+  },
+  {
+    "slug": "go-code-review",
+    "title": "Go kod incelemesi",
+    "summary": "Tek bir Go servisi veya paketine odaklanan, düzeltmelerin riske göre sıralandığı bir inceleme.",
+    "get": [
+      "Dosya ve satır bilgisiyle sıralanmış bulgular",
+      "Öncelikli sorunlar için yama planı",
+      "Testler ve hata yolları hakkında sorular"
+    ],
+    "send": [
+      "Depo bağlantısı veya arşiv",
+      "Bu kodun amacı"
+    ]
+  },
+  {
+    "slug": "go-concurrency-review",
+    "title": "Go eşzamanlılık incelemesi",
+    "summary": "Tek bir Go paketinde yarış durumlarını, sızıntıları ve kapanış hatalarını tespit etme.",
+    "get": [
+      "Satır referanslarıyla bulgu listesi",
+      "Minimal yeniden üretim taslağı",
+      "Daha güvenli bir tasarım eskizi"
+    ],
+    "send": [
+      "Paket veya depo bağlantısı",
+      "Nasıl çalıştığı ve durdurulduğu"
+    ]
+  },
+  {
+    "slug": "go-test-gaps",
+    "title": "Go test eksiklikleri incelemesi",
+    "summary": "Go testlerinizin hangi hata yollarını kapsamadığını görme.",
+    "get": [
+      "Fonksiyona göre eksiklik tablosu",
+      "Öncelikle eklenecek beş test durumu",
+      "Küçük bir örnek test"
+    ],
+    "send": [
+      "Depo bağlantısı veya arşiv",
+      "Bozulması halinde riskli olanlar"
+    ]
+  },
+  {
+    "slug": "sql-review",
+    "title": "SQL sorgu incelemesi",
+    "summary": "En fazla beş sorgu için doğruluk ve performans incelemesi.",
+    "get": [
+      "Her sorgu için satır notları",
+      "Muhtemel çalışma riskleri",
+      "Bir sorgunun daha temiz yeniden yazımı"
+    ],
+    "send": [
+      "Sorgular ve tablo tanımları",
+      "Veritabanı motoru"
+    ]
+  },
+  {
+    "slug": "sql-index-plan",
+    "title": "SQL indeks planı",
+    "summary": "Jenerik bir kontrol listesi değil, gerçek sorgularınıza bağlı bir indeks planı.",
+    "get": [
+      "Önerilen indeks seti",
+      "Beklenen kazanç ve ödünler",
+      "Göç taslağı"
+    ],
+    "send": [
+      "Sorgular ve şema",
+      "Tablo boyutları veya satır tahminleri"
+    ]
+  },
+  {
+    "slug": "api-contract-review",
+    "title": "API sözleşme incelemesi",
+    "summary": "Tek bir API spesifikasyonunda belirsiz durumları, eksik alanları ve kırıcı değişiklikleri kontrol etme.",
+    "get": [
+      "Sözleşme eksiklikleri listesi",
+      "Revize edilmiş alan tablosu",
+      "Kısa bir test durumu listesi"
+    ],
+    "send": [
+      "OpenAPI dosyası veya uç nokta dokümanları",
+      "İstemcilerin bağımlı olduğu şeyler"
+    ]
+  },
+  {
+    "slug": "ci-review",
+    "title": "CI hattı incelemesi",
+    "summary": "Tek bir hatta israf edilen dakikaları, kararsız adımları ve eksik kontrolleri bulma.",
+    "get": [
+      "Aşama aşama inceleme",
+      "Değere göre sıralanmış beş düzeltme",
+      "Kısa bir önce-sonra eskizi"
+    ],
+    "send": [
+      "CI yapılandırması",
+      "Son zamanlardaki bir başarısız çalıştırma günlüğü"
+    ]
+  },
+  {
+    "slug": "actions-fix",
+    "title": "GitHub Actions düzeltmesi",
+    "summary": "Tek bir başarısız iş akışını küçük, okunabilir bir dosyaya dönüştürme.",
+    "get": [
+      "Düzeltilmiş iş akışı dosyası",
+      "Ana düzeltme hakkında yorumlar",
+      "Kısa bir geri alma notu"
+    ],
+    "send": [
+      "İş akışı dosyası ve hata günlüğü",
+      "Bunu tetikleyen olay"
+    ]
+  },
+  {
+    "slug": "dockerfile-review",
+    "title": "Dockerfile incelemesi",
+    "summary": "Daha az sürpriz yeniden derlemelerle daha küçük ve güvenli bir görüntü.",
+    "get": [
+      "Annotasyonlu Dockerfile",
+      "İyileştirilmiş bir versiyon",
+      "Görüntü boyutu kazançları listesi"
+    ],
+    "send": [
+      "Dockerfile",
+      "Derleme komutu ve temel görüntü"
+    ]
+  },
+  {
+    "slug": "bash-review",
+    "title": "Bash betiği incelemesi",
+    "summary": "Bir kabuk betiğini çerçeveye dönüştürmeden daha güvenli hale getirme.",
+    "get": [
+      "Satıra göre risk listesi",
+      "Düzeltilmiş betik",
+      "Üç durumlu test kontrol listesi"
+    ],
+    "send": [
+      "Betik ve çalışma şekli",
+      "Hedef kabuk ve işletim sistemi"
+    ]
+  },
+  {
+    "slug": "tech-spec",
+    "title": "Teknik spesifikasyon",
+    "summary": "Notlarınızdan hazırlanan; hedef, kısıtlar, tasarım, riskler ve açık soruları içeren kısa bir spesifikasyon.",
+    "get": [
+      "Markdown formatında tek sayfalık bir spesifikasyon",
+      "Sorumluları belirtilmiş bir karar listesi",
+      "Çözülecek açık sorular"
+    ],
+    "send": [
+      "Notlarınızın veya sesli notunuzun özeti",
+      "Sorun ve kısıtlar"
+    ]
+  },
+  {
+    "slug": "adr",
+    "title": "Mimari karar kaydı",
+    "summary": "Bir sonraki mühendisin nedenini anlaması için tek bir seçimin kaydedilmesi.",
+    "get": [
+      "Tek sayfalık bir ADR",
+      "Alternatifler ve sonuçları",
+      "Bir inceleme kontrol listesi"
+    ],
+    "send": [
+      "Karar ve gerekçesi",
+      "Değerlendirdiğiniz seçenekler"
+    ]
+  },
+  {
+    "slug": "readme-rewrite",
+    "title": "README yeniden yazımı",
+    "summary": "Yeni bir kullanıcının klonlamadan ilk sonuca kadar takip edebileceği bir README.",
+    "get": [
+      "Yeni bir README",
+      "Komutlarınıza göre test edilmiş hızlı başlangıç",
+      "Kısa bir yapı özeti"
+    ],
+    "send": [
+      "Depo bağlantınız veya mevcut README",
+      "Ana kullanıcı ve görev"
+    ]
+  },
+  {
+    "slug": "api-docs",
+    "title": "API dokümanları düzenlemesi",
+    "summary": "Tek bir API referansı için örneklerin, parametrelerin ve hataların netleştirilmesi.",
+    "get": [
+      "Düzenlenmiş bir referans bölümü",
+      "Beş eksik örnek",
+      "Belirsiz terimler listesi"
+    ],
+    "send": [
+      "Mevcut dokümanlar ve spesifikasyon",
+      "Tipik bir istemci isteği"
+    ]
+  },
+  {
+    "slug": "postmortem",
+    "title": "Olay sonrası analizi",
+    "summary": "Olay notlarının suçlamasız bir zaman çizelgesi ve aksiyonlara dönüştürülmesi.",
+    "get": [
+      "Tek sayfalık bir olay sonrası analizi",
+      "Notlardan oluşturulmuş zaman çizelgesi",
+      "Sorumluları belirtilmiş beş aksiyon maddesi"
+    ],
+    "send": [
+      "Olay notları ve zaman damgaları",
+      "Etki ve çözümü sağlayan unsur"
+    ]
+  },
+  {
+    "slug": "runbook",
+    "title": "Tek servis için çalışma kitabı",
+    "summary": "Gece 2'de nöbetteki kişi için adım adım bir rehber.",
+    "get": [
+      "Adımları ve sinyalleri içeren bir çalışma kitabı",
+      "Önce neyin kontrol edileceği",
+      "Kısa bir eskalasyon listesi"
+    ],
+    "send": [
+      "Servis özeti ve uyarılar",
+      "Bilinen arıza modları"
+    ]
+  },
+  {
+    "slug": "threat-model",
+    "title": "Tehdit modeli eskizi",
+    "summary": "Tek bir küçük API veya web uygulaması için kompakt bir tehdit modeli.",
+    "get": [
+      "Bir veri akışı eskizi",
+      "Sıralanmış tehdit listesi",
+      "Kısa bir azaltma planı"
+    ],
+    "send": [
+      "Mimari özeti",
+      "Kimin neye erişimi olduğu"
+    ]
+  },
+  {
+    "slug": "pr-guide",
+    "title": "PR açıklaması ve inceleme rehberi",
+    "summary": "İncelenecek kişinin önce neyi okuması gerektiğini belirten net bir PR açıklaması.",
+    "get": [
+      "Bir PR başlığı ve açıklaması",
+      "Okuma sırası",
+      "Beş inceleme sorusu"
+    ],
+    "send": [
+      "Diff veya depo bağlantısı",
+      "Değişikliğin amacı"
+    ]
+  },
+  {
+    "slug": "issue-triage",
+    "title": "Sorun triyaj paketi",
+    "summary": "Dağınık bir geri birikimin kısa ve kullanışlı bir triyaj listesine dönüştürülmesi.",
+    "get": [
+      "En fazla 30 sorunu içeren bir tablo",
+      "Etiket ve öncelik önerisi",
+      "On sonraki aksiyon"
+    ],
+    "send": [
+      "Sorun dışa aktarımı veya ekran görüntüsü",
+      "Triyaj kurallarınız"
+    ]
+  },
+  {
+    "slug": "onboarding-guide",
+    "title": "Mühendis oryantasyon rehberi",
+    "summary": "Yeni mühendislerin her zaman sorduğu soruları yanıtlayan ilk hafta rehberi.",
+    "get": [
+      "Tek sayfalık bir oryantasyon rehberi",
+      "İlk hafta görev listesi",
+      "İç terimleriniz için bir sözlük"
+    ],
+    "send": [
+      "Doküman ve depolara bağlantılar",
+      "Ekipin gerçek kurulum adımları"
+    ]
+  },
+  {
+    "slug": "csv-cleanup-plan",
+    "title": "CSV temizleme planı",
+    "summary": "Karmaşık tabular veriler için: yinelenenler, tarihler, boşluklar ve veri türleri.",
+    "get": [
+      "Sütun sütun denetim",
+      "Yeniden çalışmayı önleyen temizleme sırası",
+      "Küçük bir doğrulama kontrol listesi"
+    ],
+    "send": [
+      "Örnek CSV veya sütun profili",
+      "Verinin ne için kullanılacağı"
+    ]
+  },
+  {
+    "slug": "sheet-formula",
+    "title": "Hesap tablosu formül yardımı",
+    "summary": "Gerçek tablonuz için tek bir formülün açıklanması ve düzeltilmesi.",
+    "get": [
+      "Çalışan bir formül",
+      "Sade bir dille açıklama",
+      "Kısa bir test örneği"
+    ],
+    "send": [
+      "Formül ve beklenen sonuç",
+      "Ekran görüntüsü veya örnek satırlar"
+    ]
+  },
+  {
+    "slug": "sheet-audit",
+    "title": "Hesap tablosu modeli denetimi",
+    "summary": "Tek bir hesap tablosunun mantığını, girdilerini ve kırılgan kısımlarını kontrol edin.",
+    "get": [
+      "Sekme sekme inceleme",
+      "En riskli beş hücre veya formül",
+      "Güçlendirme kontrol listesi"
+    ],
+    "send": [
+      "Tablonun kopyası veya ekran görüntüleri",
+      "Modelin desteklediği karar"
+    ]
+  },
+  {
+    "slug": "metric-tree",
+    "title": "Panel metrik ağacı",
+    "summary": "Tek bir iş hedefini onu açıklayan metriklerle ilişkilendirin.",
+    "get": [
+      "Tek sayfalık metrik ağacı",
+      "Tanımlar ve sorumlu alanları",
+      "Düşürülecek üç metrik"
+    ],
+    "send": [
+      "Hedefiniz ve mevcut metrikler",
+      "Paneli kullananlar"
+    ]
+  },
+  {
+    "slug": "kpi-dictionary",
+    "title": "KPI sözlüğü",
+    "summary": "Her KPI için formülü ve karşı örneğiyle birlikte tek bir net tanım.",
+    "get": [
+      "KPI sözlüğü tablosu",
+      "Formül, kaynak ve sıklık",
+      "Anlamı netleştirmek için sorular"
+    ],
+    "send": [
+      "KPI listeniz",
+      "Verinin kaynağı"
+    ]
+  },
+  {
+    "slug": "data-dictionary",
+    "title": "Veri sözlüğü",
+    "summary": "Tahmin etmeden her alanı adlandırın, türünü belirtin ve açıklayın.",
+    "get": [
+      "En fazla 40 sütun için alan tablosu",
+      "Türler, izin verilen değerler ve null kuralları",
+      "Kaynak sahibine beş soru"
+    ],
+    "send": [
+      "Verinin bir örneği",
+      "Kullanım bağlamı"
+    ]
+  },
+  {
+    "slug": "sql-report-starter",
+    "title": "SQL rapor başlangıcı",
+    "summary": "Tek bir sorudan okunabilir bir sorgu ve özet rapor.",
+    "get": [
+      "Yorumlu SQL sorgusu",
+      "Tek sayfalık sonuç özeti",
+      "Kontroller ve sınırlar listesi"
+    ],
+    "send": [
+      "Sorunuz ve şema",
+      "Veritabanı motoru"
+    ]
+  },
+  {
+    "slug": "survey-plan",
+    "title": "Anket analiz planı",
+    "summary": "Cevapları toplamadan önce neyin ölçüleceğini, kesileceğini ve gösterileceğini planlayın.",
+    "get": [
+      "Soru-metrik eşleme haritası",
+      "Örnek plan ve uyarı listesi",
+      "Tek sayfalık sonuç şablonu"
+    ],
+    "send": [
+      "Araştırma sorunuz",
+      "Taslak anket"
+    ]
+  },
+  {
+    "slug": "experiment-readout",
+    "title": "Deneysel sonuç raporu",
+    "summary": "Deneysel verileri sınırlarını belirten kısa bir rapora dönüştürün.",
+    "get": [
+      "Tek sayfalık rapor",
+      "Sonuç tablosu ve grafik notları",
+      "Olası sonraki testler listesi"
+    ],
+    "send": [
+      "Sonuç verileri veya özeti",
+      "Hipotez ve kurulum"
+    ]
+  },
+  {
+    "slug": "chart-annotations",
+    "title": "Grafik açıklama turu",
+    "summary": "Tek bir grafiğin aslında ne gösterdiğini söyleyen kelimeler.",
+    "get": [
+      "Yeni başlık ve alt başlık",
+      "Üç açıklama",
+      "Kısa bir açıklama metni ve alternatif metin"
+    ],
+    "send": [
+      "Grafik görseli veya bağlantısı",
+      "Okuyucuların görmesini istediğiniz nokta"
+    ]
+  },
+  {
+    "slug": "competitor-teardown",
+    "title": "Rakip analizi",
+    "summary": "Üç rakibin teklifi, fiyatı, kanıtları ve eksikliklerinin yapılandırılmış incelemesi.",
+    "get": [
+      "Tek sayfalık karşılaştırma tablosu",
+      "Kamu kaynaklarından alınan iddialar ve kanıtlar",
+      "Sizin için üç fırsat alanı"
+    ],
+    "send": [
+      "Üç rakip bağlantısı",
+      "Teklifiniz veya fikriniz"
+    ]
+  },
+  {
+    "slug": "market-map",
+    "title": "Pazar haritası",
+    "summary": "Tek bir nişteki oyuncuların kaynak bağlantılı basit bir haritaya gruplandırılması.",
+    "get": [
+      "Katmanlı tek sayfalık harita",
+      "Her satır için kaynak listesi",
+      "Üç yanıtlanmamış soru"
+    ],
+    "send": [
+      "Niş ve konum",
+      "Ana oyuncuların kim olduğunu düşündüğünüz"
+    ]
+  },
+  {
+    "slug": "source-check",
+    "title": "Kaynak kontrolü",
+    "summary": "Bir iddianın kaynakları açıldığında geçerli olup olmadığının test edilmesi.",
+    "get": [
+      "İddia-kaynak tablosu",
+      "Zayıf veya eksik destek listesi",
+      "İddianın daha güvenli bir ifadesi"
+    ],
+    "send": [
+      "Paragraf veya rapor bağlantısı",
+      "En önemli iddialar"
+    ]
+  },
+  {
+    "slug": "literature-scan",
+    "title": "Literatür taraması",
+    "summary": "Bir konu üzerindeki ana makalelerin ve anlaşmazlıkların kısa, bağlantılı haritası.",
+    "get": [
+      "On ile on beş arası ana kaynak",
+      "Yöntem ve bulgu tablosu",
+      "Kısa bir sentez"
+    ],
+    "send": [
+      "Araştırma sorunuz",
+      "Tarih veya kaynak sınırlamaları"
+    ]
+  },
+  {
+    "slug": "evidence-table",
+    "title": "Kanıt tablosu",
+    "summary": "İddiaların, kaynakların ve kalitenin tek bir tabloda yan yana getirilmesi.",
+    "get": [
+      "Hesap tablosuna uygun kanıt tablosu",
+      "Her satır için güven notu",
+      "Hâlâ bilinmeyenlerin kısa özeti"
+    ],
+    "send": [
+      "Kaynaklar ve iddialar",
+      "Bu kararın hangi kararı beslediği"
+    ]
+  },
+  {
+    "slug": "interview-guide",
+    "title": "Kullanıcı görüşme rehberi",
+    "summary": "Tek bir kullanıcı görüşmesi için yedi açık uçlu soru ve derinleştirme planı.",
+    "get": [
+      "Tek sayfalık tartışma rehberi",
+      "İhtiyacınız olan yanıtlar için derinleştirme soruları",
+      "Not şablonu"
+    ],
+    "send": [
+      "Araştırma sorunuz",
+      "Kiminle görüşme yapacağınız"
+    ]
+  },
+  {
+    "slug": "survey-questions",
+    "title": "Anket soru paketi",
+    "summary": "Yanıtlayan kişiyi yönlendirmekten kaçınmak için yazılmış on iki soru.",
+    "get": [
+      "On iki anket sorusu",
+      "Yanıt ölçekleri ve yönlendirme notları",
+      "Önce test edilecek üç soru"
+    ],
+    "send": [
+      "Hedefiniz ve kitle",
+      "Zaten bildikleriniz"
+    ]
+  },
+  {
+    "slug": "research-brief",
+    "title": "Araştırma özeti",
+    "summary": "Dağınık notlardan, kaynaklar ve açık sorularla birlikte hazırlanan iki sayfalık özet.",
+    "get": [
+      "İki sayfalık özet",
+      "Kaynak listesi ve kanıt tablosu",
+      "Destekleyebileceği beş karar"
+    ],
+    "send": [
+      "Notlarınız ve bağlantılar",
+      "Kitle ve karar"
+    ]
+  },
+  {
+    "slug": "reading-brief",
+    "title": "Okuma özeti",
+    "summary": "Sınırları korunarak hazırlanan bir makale veya raporun tek sayfalık özeti.",
+    "get": [
+      "Yapılandırılmış tek sayfalık özet",
+      "Beş alıntı veya rakam",
+      "Kaynakta olmayanlar"
+    ],
+    "send": [
+      "Tam metin veya kamu bağlantısı",
+      "Öğrenmek istedikleriniz"
+    ]
+  },
+  {
+    "slug": "glossary",
+    "title": "Terimler sözlüğü",
+    "summary": "Yeni okuyucuların takip edebilmesi için bir alandaki jargonun tanımlanması.",
+    "get": [
+      "15 terimlik sözlük",
+      "Her biri için tek satırlık tanım ve örnek",
+      "Kaçınılması gereken terimler listesi"
+    ],
+    "send": [
+      "Kaynak metin veya alan",
+      "Okuyucuların seviyesi"
+    ]
+  },
+  {
+    "slug": "page-speed-audit",
+    "title": "Sayfa hızı denetimi",
+    "summary": "Tek bir sayfanın neden yavaşladığını ve önce neyin düzeltilmesi gerektiğini gösteren sade bir rapor.",
+    "get": [
+      "Sıralanmış hız sorunu listesi",
+      "Beklenen etkiyle birlikte beş düzeltme",
+      "Kısa bir araç okuma rehberi"
+    ],
+    "send": [
+      "Sayfa URL'si",
+      "Zaten denediğiniz adımlar"
+    ]
+  },
+  {
+    "slug": "seo-brief",
+    "title": "SEO içerik brifi",
+    "summary": "Gerçek bir arama niyetini karşılayan, kaynak bağlantılı tek sayfa brifi.",
+    "get": [
+      "Başlıklarla birlikte içerik brifi",
+      "Kapsanması gereken sorular ve terimler",
+      "Bağlantı ve kaynak listesi"
+    ],
+    "send": [
+      "Hedef sorgu",
+      "Siteniz ve bir rakip"
+    ]
+  },
+  {
+    "slug": "landing-teardown",
+    "title": "Landing page analizi",
+    "summary": "Sayfanın ne vaat ettiğini ve bunu neyin kanıtladığını satır satır inceleyen bir değerlendirme.",
+    "get": [
+      "Ekran görüntüsü destekli analiz",
+      "Üç mesaj düzeltmesi",
+      "Daha net bir başlık ve alt başlık"
+    ],
+    "send": [
+      "Canlı sayfa URL'si",
+      "Hedef kitle ve amaç"
+    ]
+  },
+  {
+    "slug": "meta-pack",
+    "title": "Meta başlık ve açıklama paketi",
+    "summary": "Daha net bir vaat gerektiren sayfalar için beş başlık-açıklama çifti.",
+    "get": [
+      "Beş başlık ve açıklama çifti",
+      "Uzunluk sayım tablosu",
+      "Her açı için kısa bir not"
+    ],
+    "send": [
+      "En fazla beş sayfa URL'si",
+      "Önem verdiğiniz arama ifadeleri"
+    ]
+  },
+  {
+    "slug": "schema-draft",
+    "title": "Schema.org işaretlemesi taslağı",
+    "summary": "Sayfanın gerçekten ne söylediğine dayalı, tek sayfa için küçük bir JSON-LD bloğu.",
+    "get": [
+      "JSON-LD parçası",
+      "Alan-sayfa eşleme tablosu",
+      "Eklenecek eksik bilgiler listesi"
+    ],
+    "send": [
+      "Sayfa URL'si veya metni",
+      "Sayfa türü"
+    ]
+  },
+  {
+    "slug": "url-audit",
+    "title": "Sitemap ve URL denetimi",
+    "summary": "Tek bir sitedeki yinelenen, yetim ve kötü adlandırılmış URL'leri tespit edin.",
+    "get": [
+      "En fazla 100 URL'lik tablo",
+      "Basit bir birleştirme ve yönlendirme planı",
+      "Daha kısa bir adlandırma kuralı"
+    ],
+    "send": [
+      "Sitemap veya URL dışa aktarımı",
+      "Sitenin ana bölümleri"
+    ]
+  },
+  {
+    "slug": "a11y-audit",
+    "title": "Erişilebilirlik hızlı denetimi",
+    "summary": "Tek bir sayfadaki beş yaygın engel ve kod düzeyinde düzeltmeleri.",
+    "get": [
+      "Kanıtıyla birlikte beş sorun bulgusu",
+      "Her biri için kısa bir kod düzeltmesi",
+      "Manuel test kontrol listesi"
+    ],
+    "send": [
+      "Sayfa URL'si",
+      "Değişmeden kalması gereken kısımlar"
+    ]
+  },
+  {
+    "slug": "broken-links",
+    "title": "Kırık bağlantı denetimi",
+    "summary": "En fazla 200 bağlantıyı kontrol edip hangilerinin kaldırılması, düzeltilmesi veya yönlendirilmesi gerektiğini belirtin.",
+    "get": [
+      "Bağlantı durumu tablosu",
+      "Düzeltme sırası",
+      "Kısa bir yönlendirme haritası"
+    ],
+    "send": [
+      "URL listesi veya sitemap",
+      "Sitenin ana bölümleri"
+    ]
+  },
+  {
+    "slug": "product-copy",
+    "title": "Ürün sayfası metni",
+    "summary": "Tek bir alıcı, tek bir sorun ve tek bir kanıt etrafında kurgulanmış ürün sayfası metni.",
+    "get": [
+      "Sayfa başlığı ve alt başlığı",
+      "Üç fayda bloğu",
+      "SSS ve CTA seti"
+    ],
+    "send": [
+      "Ürününüz ve fiyatı",
+      "Alıcı ve elinizdeki kanıt"
+    ]
+  },
+  {
+    "slug": "event-plan",
+    "title": "Analitik olay planı",
+    "summary": "Bir dashboard oluşturmaktan önce izlemeye değer birkaç olayı adlandırın.",
+    "get": [
+      "Olay sözlüğü",
+      "Öncelik sırası",
+      "Önce cevaplanması gereken beş soru"
+    ],
+    "send": [
+      "Ürününüz ve hedefleriniz",
+      "Zaten izlediğiniz veriler"
+    ]
+  },
+  {
+    "slug": "sop",
+    "title": "Tek görev için SOP",
+    "summary": "Tekrarlanan bir görevi, başka birinin sormadan yürütebileceği şekilde yazın.",
+    "get": [
+      "Adım adım SOP",
+      "Kontrol listesi ve sorumlu alanı",
+      "Beş yaygın hata noktası"
+    ],
+    "send": [
+      "Şu an yaptığınız adımlar",
+      "Ekran görüntüleri veya araç adları"
+    ]
+  },
+  {
+    "slug": "onboarding-emails",
+    "title": "Müşteri onboarding e-posta seti",
+    "summary": "Beklentileri ve sonraki adımları belirleyen üç karşılama e-postası.",
+    "get": [
+      "Bir karşılama e-postası",
+      "Başlangıç öncesi kontrol listesi e-postası",
+      "Birinci gün takip e-postası"
+    ],
+    "send": [
+      "Hizmetiniz ve süreç",
+      "Müşteri iletişim bilgileri ve tarihler"
+    ]
+  },
+  {
+    "slug": "invoice-reminders",
+    "title": "Fatura hatırlatma dizisi",
+    "summary": "Ödemeyi kolaylaştıran üç kibar hatırlatma.",
+    "get": [
+      "Her aşama için bir hatırlatma",
+      "Kısa bir ödeme bağlantısı notu",
+      "Son bildirim satırı"
+    ],
+    "send": [
+      "Fatura koşulları ve ton",
+      "Hatırlatmanın ne zaman gönderileceği"
+    ]
+  },
+  {
+    "slug": "privacy-notice",
+    "title": "Gizlilik bildirimi taslağı",
+    "summary": "Sitenizin gerçekten topladığı verilerle uyumlu, sade bir dilde bildirim.",
+    "get": [
+      "Gizlilik bildirimi taslağı",
+      "Veri, amaç ve saklama süresi tablosu",
+      "Eksik politika listesi"
+    ],
+    "send": [
+      "Topladığınız veriler",
+      "Siteniz ve kullandığınız araçlar"
+    ]
+  },
+  {
+    "slug": "terms-draft",
+    "title": "Şartlar sayfası taslağı",
+    "summary": "Küçük bir hizmet için kısa ve okunabilir hizmet şartları taslağı.",
+    "get": [
+      "Sade dille şartlar taslağı",
+      "Açık sorular listesi",
+      "Değişiklik günlüğü şablonu"
+    ],
+    "send": [
+      "Ne sattığınız ve nerede sattığınız",
+      "İade ve teslimat kurallarınız"
+    ]
+  },
+  {
+    "slug": "supplier-sheet",
+    "title": "Tedarikçi karşılaştırma tablosu",
+    "summary": "Anlaşmayı belirleyen kriterlere göre en fazla beş tedarikçiyi karşılaştırın.",
+    "get": [
+      "Karşılaştırma tablosu",
+      "Her tedarikçiye sorulacak sorular",
+      "Ağırlıklı karar satırı"
+    ],
+    "send": [
+      "Tedarikçi bağlantıları ve fiyatlar",
+      "Öncelikler ve kısıtlamalar"
+    ]
+  },
+  {
+    "slug": "job-post",
+    "title": "Tek pozisyon için iş ilanı",
+    "summary": "İşi, seviyeyi ve koşulları açıkça belirten net bir iş ilanı.",
+    "get": [
+      "En fazla 500 kelimelik iş ilanı",
+      "Eleme kontrol listesi",
+      "Beş mülakat sorusu"
+    ],
+    "send": [
+      "Pozisyon ve seviye",
+      "Ekip yapınız ve maaş aralığı"
+    ]
+  },
+  {
+    "slug": "scorecard",
+    "title": "Mülakat puan kartı",
+    "summary": "Mülakat sürecinin her aday için aynı şeyleri puanlamasını sağlayın.",
+    "get": [
+      "Beş kriterli puan kartı",
+      "Her puan için örnekler",
+      "Kısa değerlendirme şablonu"
+    ],
+    "send": [
+      "Pozisyonun sonuçları",
+      "İşe alım ekibinin zaten sorduğu sorular"
+    ]
+  },
+  {
+    "slug": "project-onepager",
+    "title": "Proje tek sayfalık özeti",
+    "summary": "Projenin ne olduğunu, neden şimdi yapıldığını ve bitmiş sayılmasının ne anlama geldiğini tek sayfada anlatan belge.",
+    "get": [
+      "Tek sayfalık proje özeti",
+      "Risk tablosu",
+      "Alınması gereken beş karar"
+    ],
+    "send": [
+      "Proje notları",
+      "Hedef kitle ve son tarih"
+    ]
+  },
+  {
+    "slug": "launch-plan",
+    "title": "30 günlük lansman planı",
+    "summary": "Sorumluları, kontrolleri ve tek bir lansman kriterini içeren haftalık lansman planı.",
+    "get": [
+      "30 günlük plan",
+      "Risk kontrol listesi",
+      "Lansman günü kontrol listesi"
+    ],
+    "send": [
+      "Ne zaman ve neyi başlattığınız",
+      "Bütçeniz ve ekibiniz"
+    ]
+  },
+  {
+    "slug": "cold-email",
+    "title": "Soğuk tanıtım e-postası",
+    "summary": "Meşgul bir kişiye yanıt verme nedeni veren kısa bir e-posta.",
+    "get": [
+      "Bir konu satırı ve e-posta",
+      "Bir takip e-postası",
+      "Kısa bir kişiselleştirme kontrol listesi"
+    ],
+    "send": [
+      "Kime e-posta gönderdiğiniz ve neden",
+      "Teklifiniz ve kanıtlarınız"
+    ]
+  },
+  {
+    "slug": "follow-up-sequence",
+    "title": "Takip e-posta dizisi",
+    "summary": "Rahatsız etmek yerine bir şeyler katan üç takip e-postası.",
+    "get": [
+      "Üç kısa takip e-postası",
+      "Gönderim zamanlaması ve tetikleyiciler",
+      "İki olası itiraza karşı yanıt"
+    ],
+    "send": [
+      "İlk e-posta ve teklif",
+      "İyi bir yanıtın nasıl göründüğü"
+    ]
+  },
+  {
+    "slug": "mini-proposal",
+    "title": "Teklif kısa formu",
+    "summary": "Tek sayfada faydalı bir teklif: sorunları, vaadiniz, fiyat ve sonraki adım.",
+    "get": [
+      "Tek sayfalık bir teklif",
+      "Kapsam tablosu",
+      "Kabul e-postası"
+    ],
+    "send": [
+      "Sohbet notları",
+      "Kapsamınız ve fiyatınız"
+    ]
+  },
+  {
+    "slug": "pricing-page-review",
+    "title": "Fiyatlandırma sayfası incelemesi",
+    "summary": "Fiyatlarınızın, kademelerinizin ve metinlerinizin alıcının gerçek sorularını yanıtladığını kontrol edin.",
+    "get": [
+      "Fiyatlandırma sayfası incelemesi",
+      "Daha net bir kademe tablosu",
+      "Ele alınması gereken beş itiraz"
+    ],
+    "send": [
+      "Fiyatlandırma sayfası URL'niz",
+      "Kimin satın aldığı ve neyi karşılaştırdığı"
+    ]
+  },
+  {
+    "slug": "objection-sheet",
+    "title": "İtiraz yanıt sayfası",
+    "summary": "Her biri sakin yanıtlar ve tek bir kanıt noktası içeren on iki yaygın itiraz.",
+    "get": [
+      "On iki itirazdan oluşan bir tablo",
+      "Her biri için bir yanıt",
+      "Geri sorulacak üç soru"
+    ],
+    "send": [
+      "Ürününüz ve alıcınız",
+      "En sık duyduğunuz itirazlar"
+    ]
+  },
+  {
+    "slug": "support-macros",
+    "title": "Destek makro paketi",
+    "summary": "Destek gelen kutunuzda tekrarlanan sorular için on iki yanıt şablonu.",
+    "get": [
+      "On iki yanıt makrosu",
+      "İki örnek içeren bir ton kılavuzu",
+      "Kısa bir eskalasyon kuralı"
+    ],
+    "send": [
+      "Beş örnek destek e-postası",
+      "İade ve politika kurallarınız"
+    ]
+  },
+  {
+    "slug": "faq-from-inbox",
+    "title": "Destek gelen kutunuzdan SSS",
+    "summary": "Gerçek müşteri sorularını yanıtları kısaltan kısa bir SSS'ye dönüştürün.",
+    "get": [
+      "En fazla on iki sorudan oluşan bir SSS",
+      "Her soru için bir kaynak sayısı",
+      "Yukarıda düzeltilmesi gereken eksiklikler listesi"
+    ],
+    "send": [
+      "Destek e-postaları veya sohbet dışa aktarımı",
+      "Ürün bağlamı"
+    ]
+  },
+  {
+    "slug": "call-recap",
+    "title": "Satış görüşmesi özet e-postası",
+    "summary": "Sorunu, anlaşmayı ve tek bir sonraki adımı belirten bir özet.",
+    "get": [
+      "Bir özet e-postası",
+      "Kısa bir eylem listesi",
+      "Sessizlik için bir takip"
+    ],
+    "send": [
+      "Notlarınız veya kayıt özeti",
+      "Sonraki ne yapmayı anlaştığınız"
+    ]
+  },
+  {
+    "slug": "apology-email",
+    "title": "Müşteri özür e-postası",
+    "summary": "Bahaneler sunmadan neyin yanlış gittiğini, ne yapacağınızı ve ne zaman yapacağınızı belirtin.",
+    "get": [
+      "Bir özür e-postası",
+      "İç takip notu",
+      "İki kısa takip seçeneği"
+    ],
+    "send": [
+      "Ne olduğu ve olgular",
+      "Çözüm ve son tarih"
+    ]
+  },
+  {
+    "slug": "case-study",
+    "title": "Müşteri görüşmesinden vaka çalışması",
+    "summary": "Sadece müşterinin kendi sözlerini ve verilerini kullanan, tek müşteri görüşmesinden tek sayfalık bir vaka çalışması.",
+    "get": [
+      "Tek sayfalık bir vaka çalışması",
+      "Kısa bir alıntı bloğu",
+      "Müşteriyle onaylanacak olgular listesi"
+    ],
+    "send": [
+      "Görüşme notları veya kaydı",
+      "Doğrulayabileceğiniz sonuçlar"
+    ]
+  },
+  {
+    "slug": "learning-plan",
+    "title": "30 günlük öğrenme planı",
+    "summary": "Elinizdeki süreye göre tek bir beceri için gerçekçi bir plan.",
+    "get": [
+      "Dört haftalık plan",
+      "Haftada bir küçük teslimat",
+      "Gözden geçirme ve telafi kuralı"
+    ],
+    "send": [
+      "Beceriniz ve seviyeniz",
+      "Günlük dakika sayısı ve son tarih"
+    ]
+  },
+  {
+    "slug": "topic-map",
+    "title": "Beceri konu haritası",
+    "summary": "Büyük bir beceriyi önce ne öğrenileceğini gösteren bir haritaya ayırın.",
+    "get": [
+      "Katmanlı bir konu haritası",
+      "Neden önce bu notu",
+      "Araştırılacak beş terim"
+    ],
+    "send": [
+      "Öğrenmek istediğiniz beceri",
+      "Mevcut seviyeniz"
+    ]
+  },
+  {
+    "slug": "study-questions",
+    "title": "Çalışma soru seti",
+    "summary": "Tanımayı değil, anlama düzeyini ölçen on pratik soru.",
+    "get": [
+      "Cevapları on soru",
+      "Her sorunun nerede işe yaradığı",
+      "Kısa bir öz değerlendirme rehberi"
+    ],
+    "send": [
+      "Malzeme veya konu",
+      "Seviyeniz"
+    ]
+  },
+  {
+    "slug": "recall-deck",
+    "title": "Aralıklı hatırlama desteği taslağı",
+    "summary": "Jenerik bilgilerden değil, kendi notlarınızdan oluşturulmuş küçük bir kart desteği.",
+    "get": [
+      "30 kartlık desteğin taslağı",
+      "Gözden geçirme takvimi",
+      "Kesilecek beş kart"
+    ],
+    "send": [
+      "Notlarınız veya kaynak metin",
+      "Hatırlamanız gerekenler"
+    ]
+  },
+  {
+    "slug": "reading-path",
+    "title": "Notlu okuma yolu",
+    "summary": "Doğru sıradaki altı kaynak, her biri için okuma nedeni.",
+    "get": [
+      "Altı maddelik okuma yolu",
+      "Kaynak başına tek satırlık not",
+      "Başlamadan önce üç soru"
+    ],
+    "send": [
+      "Konu ve hedefiniz",
+      "Ayırabileceğiniz süre"
+    ]
+  },
+  {
+    "slug": "talk-outline",
+    "title": "Konuşma taslağı",
+    "summary": "Metin dolu slaytlar olmadan tek bir fikri aktaran konuşma yapısı.",
+    "get": [
+      "Süreli konuşma taslağı",
+      "Üç slaytlık storyboard",
+      "Hazırlanacak beş soru"
+    ],
+    "send": [
+      "Konu, kitle ve süre",
+      "Ana mesajınız"
+    ]
+  },
+  {
+    "slug": "workshop-agenda",
+    "title": "Atölye gündemi",
+    "summary": "Tek bir hedefi, net rolleri ve sonunda bir kararı içeren sıkı bir gündem.",
+    "get": [
+      "Süreli gündem",
+      "Fasilite kontrol listesi",
+      "Tek sayfalık takip şablonu"
+    ],
+    "send": [
+      "Hedef ve katılımcılar",
+      "Zaman ve oda veya arama"
+    ]
+  },
+  {
+    "slug": "weekly-review",
+    "title": "Haftalık değerlendirme şablonu",
+    "summary": "On dakika süren ve günlük haline gelmeyen tek sayfalık bir değerlendirme.",
+    "get": [
+      "Tek sayfalık şablon",
+      "Önemli üç soru",
+      "Basit bir öncelik kuralı"
+    ],
+    "send": [
+      "Mevcut haftanın görevleri",
+      "Çalışmanızın desteklemesi gerekenler"
+    ]
+  },
+  {
+    "slug": "decision-log",
+    "title": "Karar günlüğü şablonu",
+    "summary": "Seçimleri, nedenleri ve sahiplerini kaydetmek için hafif bir şablon.",
+    "get": [
+      "Tablo şablonu",
+      "Üç örnek satır",
+      "Kısa bir gözden geçirme kuralı"
+    ],
+    "send": [
+      "Yaptığınız karar türleri",
+      "Günlüğün nerede tutulacağı"
+    ]
+  },
+  {
+    "slug": "personal-brief",
+    "title": "Kişisel tek sayfalık özet",
+    "summary": "Mevcut hedefinizi, taahhütlerinizi ve sonraki adımı tek sayfaya yazın.",
+    "get": [
+      "Tek sayfalık özet",
+      "Haftalık odak bloğu",
+      "Gelecek ay tekrar gözden geçirilecek üç soru"
+    ],
+    "send": [
+      "Hedefiniz ve mevcut taahhütleriniz",
+      "Karşınıza çıkan sonraki seçim"
+    ]
+  }
+]
