@@ -1,5 +1,7 @@
 .DS_Store
 bin/
 *.test
+.gocache/
+.gotmp/
 data/.translate.*.json
 data/.translate.*.fail.txt

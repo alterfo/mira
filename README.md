@@ -8,8 +8,10 @@ Mira is one static catalogue of 100 small, fixed-scope services.
 - Navigation: language, then product. Categories are filters, not separate routes.
 - Price: CNY only, shown as ¥ and CNY. The order path uses Alipay.
 - Hosting: static files in `docs/`, served by GitHub Pages.
+- Mailbox: `mira@alterfo.ru`, a receive-only service documented in [cmd/mail](cmd/mail/README.md).
 
-The catalogue is the product. There are no per-product subdomains, accounts, or backend.
+The catalogue is the product. There are no per-product subdomains, accounts, or website backend.
+The separate receive-only mail service runs on the shared FreeBSD VPS.
 
 ## Routes
 
@@ -37,10 +39,10 @@ The price is stored once as an integer in `priceCny`. Pages render it as `¥299 
 
 ## Build and verify
 
-Go 1.26.2, no third-party modules.
+Go 1.26.2. The site generator uses only the standard library; the mail package uses `golang.org/x/text` for charset decoding.
 
 ```sh
-gofmt -w cmd/site/*.go cmd/translate/*.go
+gofmt -w cmd/site/*.go cmd/translate/*.go cmd/mail/*.go
 go test ./...
 go vet ./...
 go run ./cmd/site -out docs
@@ -79,6 +81,11 @@ GitHub Pages serves `docs/` from `main`. The build includes `docs/CNAME` for `mi
 Production: `https://mira.alterfo.ru/`
 
 The `https://alterfo.github.io/mira/` preview URL redirects to production.
+
+## Mail
+
+The mailbox, SMTP service, web inbox, DNS records, and VPS runbook live in [cmd/mail](cmd/mail/README.md).
+The website itself remains static and reads the order address from `data/site.json`.
 
 ## Fonts
 

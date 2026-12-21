@@ -1,0 +1,44 @@
+#!/bin/sh
+
+# PROVIDE: mira_mail
+# REQUIRE: NETWORKING
+# KEYWORD: shutdown
+
+. /etc/rc.subr
+
+name="mira_mail"
+rcvar="${name}_enable"
+pidfile="/var/run/${name}.pid"
+logfile="/var/log/${name}.log"
+
+load_rc_config $name
+: ${mira_mail_enable:="NO"}
+
+mira_mail_start()
+{
+	touch "${logfile}"
+	chmod 600 "${logfile}"
+	/usr/sbin/daemon -r -f -P "${pidfile}" -o "${logfile}" -- \
+		/usr/local/libexec/mira-mail \
+		-smtp-addr=:25 \
+		-web-addr=127.0.0.1:8100 \
+		-maildir=/var/db/mira-mail \
+		-domain=alterfo.ru \
+		-local=mira \
+		-max-mb=10 \
+		-quota-mb=250 \
+		-cert /var/db/caddy/data/caddy/certificates/acme-v02.api.letsencrypt.org-directory/mail.alterfo.ru/mail.alterfo.ru.crt \
+		-key /var/db/caddy/data/caddy/certificates/acme-v02.api.letsencrypt.org-directory/mail.alterfo.ru/mail.alterfo.ru.key
+}
+
+mira_mail_stop()
+{
+	if [ -f "${pidfile}" ]; then
+		kill "$(cat "${pidfile}")"
+	fi
+}
+
+start_cmd="mira_mail_start"
+stop_cmd="mira_mail_stop"
+
+run_rc_command "$1"

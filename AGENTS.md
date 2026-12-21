@@ -5,7 +5,7 @@ Read `README.md` first. English docs are canonical; update the matching `.ru.md`
 ## Commands
 
 ```sh
-gofmt -w cmd/site/*.go cmd/translate/*.go
+gofmt -w cmd/site/*.go cmd/translate/*.go cmd/mail/*.go
 go test ./...
 go vet ./...
 go run ./cmd/site -out docs
@@ -28,7 +28,9 @@ Run tests after every change to `data/`, `web/`, or `cmd/`. Regenerate `docs/` a
 - Keep the single design system: shared template, palette, type scale, card grid, price block, buttons, and footer.
 - Use local WOFF2 files from `web/assets/fonts/`. Do not add a CDN, remote font, or tracker.
 - Do not add a language switch flag. Use native language labels (`English`, `简体中文`, `Türkçe`).
-- Public names are limited to the repository `alterfo/mira` and hosts `mira.alterfo.ru` and `alterfo.github.io/mira/`. Do not create another repository, hostname, or certificate without a direct request.
+- Public names are limited to the repository `alterfo/mira` and hosts `mira.alterfo.ru`, `mail.alterfo.ru`, and `alterfo.github.io/mira/`. Do not create another repository, hostname, or certificate without a direct request.
+- The mailbox `mira@alterfo.ru` is receive-only on the shared VPS. Never touch `radarsvc`, unrelated Caddy vhosts, or unrelated PF rules. See `cmd/mail/README.md`.
+- Do not change the public email in `data/site.json` until an external SMTP delivery has succeeded.
 - Never publish, push, post, or email from Oleg's accounts without a direct request. The current publication route is the `alterfo/mira` repository and GitHub Pages.
 - Write code without comments. Use Go for generators, checks, and utilities.
 - If you call qwen3.8 on ai-box, do not change `num_ctx`: the slot pins the default context, and another context forces a slow reload. Use the existing `/api/ps` state to confirm the loaded model.
