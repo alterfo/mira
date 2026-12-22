@@ -94,7 +94,7 @@ The admin at `https://mail.alterfo.ru/lab/` uses the existing mail Basic Auth.
 It creates and edits text widgets, assigns a page and locale, sets the A/B weight, and shows views, clicks and CTR.
 State persists in `/var/db/mira-mail/widgets.json`.
 
-Every generated page contains a hidden widget slot and `assets/lab.js`.
+Every catalogue and product page contains a hidden widget slot and `assets/lab.js`. The no-JS language chooser has no slot.
 On `mira.alterfo.ru` the loader calls `https://mail.alterfo.ru/api/widget/assign`; a CTA click posts to `/api/widget/click`.
 The API returns plain text and a validated link, never HTML.
 `/api/widget/*` is the only public widget route and bypasses mail Basic Auth; `/lab/` stays protected.
