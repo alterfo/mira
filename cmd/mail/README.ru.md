@@ -86,12 +86,11 @@ Pidfile супервизора важен для перезапуска: с pidf
 
 ## DNS, Email Routing и файрвол
 
-Reg.ru — регистратор. WhoIs показывает nameserver Cloudflare `chloe.ns.cloudflare.com` и `cullen.ns.cloudflare.com`, но зона `.ru` всё ещё делегирует `alterfo.ru` на `ns1.reg.ru` и `ns2.reg.ru`.
-Зона Cloudflare в статусе pending и пока не авторитативна.
-В ожидающей зоне есть прежние записи GitHub Pages для `alterfo.ru`, `mira.alterfo.ru`, `www.alterfo.ru` и `lumen.alterfo.ru`, A-запись `mail.alterfo.ru` на `209.131.70.106` и записи SMTP.
+Reg.ru — регистратор. WhoIs и публичный DNS показывают nameserver Cloudflare `chloe.ns.cloudflare.com` и `cullen.ns.cloudflare.com`.
+Делегирование `.ru` переключилось на Cloudflare в 05:33 UTC 22 декабря 2026; теперь Cloudflare авторитативен.
+В зоне есть прежние записи GitHub Pages для `alterfo.ru`, `mira.alterfo.ru`, `www.alterfo.ru` и `lumen.alterfo.ru`, A-запись `mail.alterfo.ru` на `209.131.70.106` и записи SMTP.
 
-Email Routing ещё не включён.
-Когда зона станет активной, включи его и добавь `mira@alterfo.ru` в правило Worker.
+Email Routing ещё не включён. Включи его и добавь `mira@alterfo.ru` в правило Worker.
 Тогда Cloudflare опубликует MX, SPF и DKIM для Email Routing.
 Не называй путь приёма доказанным, пока реальное внешнее письмо не сохранено и не возвращено через `/api/messages`.
 
@@ -110,13 +109,14 @@ Caddyfile до правки под Cloudflare ingress: `/usr/local/etc/caddy/Cad
 HTTPS-просмотрщик и API отвечают; локальная отправка через STARTTLS принята и сохранена.
 Cloudflare Email Worker развёрнут, а `/api/inbound` без авторизации возвращает 401.
 
-Зона Cloudflare всё ещё pending: зона `.ru` всё ещё отдаёт nameserver регистратора.
-Поэтому Email Routing не включён, и внешнее письмо на `mira@alterfo.ru` не доставлено.
+Зона Cloudflare активна и авторитативна через делегирование `.ru` (проверено в 05:33 UTC).
+Email Routing всё ещё не включён: MX-записей в зоне нет, внешнее письмо на `mira@alterfo.ru` не доставлено.
 `data/site.json` и сгенерированный сайт всё ещё используют `osidorkin85@gmail.com`.
 Меняй этот адрес только после настоящего внешнего письма, доступного через `/api/messages`.
 
 Сеть HexCore по-прежнему отбрасывает TCP 25 в обе стороны.
 Не открывай и не перепроверяй порт 25; предполагаемый путь входа — Cloudflare Email Routing.
+SMTP-баннер через собственный SOCKS-туннель VPS — локальный hairpin; он не доказывает доступность из интернета.
 Для ответа с этого ящика всё ещё нужен отдельный релей или почтовый клиент.
 
 ## Проверки

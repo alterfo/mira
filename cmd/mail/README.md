@@ -86,12 +86,11 @@ The supervisor pidfile is part of the restart contract: a child pidfile would ma
 
 ## DNS, Email Routing, and firewall
 
-Reg.ru is the registrar. WhoIs reports the Cloudflare nameservers `chloe.ns.cloudflare.com` and `cullen.ns.cloudflare.com`, but the `.ru` TLD still delegates `alterfo.ru` to `ns1.reg.ru` and `ns2.reg.ru`.
-The Cloudflare zone is pending and is not authoritative yet.
-The pending zone contains the existing GitHub Pages records for `alterfo.ru`, `mira.alterfo.ru`, `www.alterfo.ru`, and `lumen.alterfo.ru`, the `mail.alterfo.ru` A record `209.131.70.106`, and the SMTP records.
+Reg.ru is the registrar. WhoIs and public DNS report the Cloudflare nameservers `chloe.ns.cloudflare.com` and `cullen.ns.cloudflare.com`.
+The `.ru` TLD delegation switched to Cloudflare at 05:33 UTC on 2026-12-22; Cloudflare is now authoritative.
+The zone contains the existing GitHub Pages records for `alterfo.ru`, `mira.alterfo.ru`, `www.alterfo.ru`, and `lumen.alterfo.ru`, the `mail.alterfo.ru` A record `209.131.70.106`, and the SMTP records.
 
-Email Routing is not enabled yet.
-When the zone becomes active, enable it and add `mira@alterfo.ru` to the Worker routing rule.
+Email Routing is not enabled yet. Enable it and add `mira@alterfo.ru` to the Worker routing rule.
 Cloudflare will then publish the Email Routing MX, SPF, and DKIM records.
 Do not call the receive route proven until a real external message is stored and returned by `/api/messages`.
 
@@ -110,13 +109,14 @@ The VPS mail service is installed and listens on `*:25` and `127.0.0.1:8100`.
 The HTTPS mail viewer and API answer; a local STARTTLS submission was accepted and stored.
 The Cloudflare Email Worker is deployed, and unauthenticated `/api/inbound` returns 401.
 
-The Cloudflare zone is still pending: the `.ru` TLD delegation still returns the registrar nameservers.
-Email Routing is therefore not enabled, and no external message has been delivered to `mira@alterfo.ru`.
+The Cloudflare zone is active and authoritative through the `.ru` TLD delegation (verified 05:33 UTC).
+Email Routing is still not enabled; the zone has no MX records, and no external message has been delivered to `mira@alterfo.ru`.
 `data/site.json` and the generated site still use `osidorkin85@gmail.com`.
 Change that address only after a real external message is stored and visible through `/api/messages`.
 
 HexCore upstream still drops TCP 25 in both directions.
 Do not reopen or retest port 25; the intended inbound path is Cloudflare Email Routing.
+An SMTP banner reached through the VPS's own SOCKS tunnel is a local hairpin and does not prove internet reachability.
 Replying from this mailbox still needs a separate relay or mail client.
 
 ## Checks
