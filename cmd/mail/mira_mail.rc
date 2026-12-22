@@ -25,6 +25,7 @@ mira_mail_start()
 		-maildir=/var/db/mira-mail \
 		-domain=alterfo.ru \
 		-local=mira \
+		-ingest-token-file=/usr/local/etc/mira-mail/ingest-token \
 		-max-mb=10 \
 		-quota-mb=250 \
 		-cert /var/db/caddy/data/caddy/certificates/acme-v02.api.letsencrypt.org-directory/mail.alterfo.ru/mail.alterfo.ru.crt \

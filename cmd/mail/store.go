@@ -118,6 +118,21 @@ func headerSafe(value string) string {
 }
 
 func (s *Store) Save(raw []byte, envelopeFrom string, envelopeTo []string, remote, helo, domain string, tlsUsed bool) (string, error) {
+	received := "with ESMTP"
+	if tlsUsed {
+		received = "with ESMTPS"
+	}
+	trace := fmt.Sprintf("from %s ([%s]) by %s %s",
+		headerSafe(helo), headerSafe(remote), headerSafe(domain), received)
+	return s.save(raw, envelopeFrom, envelopeTo, trace)
+}
+
+func (s *Store) SaveCloudflare(raw []byte, envelopeFrom string, envelopeTo []string) (string, error) {
+	return s.save(raw, envelopeFrom, envelopeTo,
+		"from cloudflare-email-routing by mail.alterfo.ru with HTTPS")
+}
+
+func (s *Store) save(raw []byte, envelopeFrom string, envelopeTo []string, received string) (string, error) {
 	if int64(len(raw)) > s.MaxBytes {
 		return "", errMessageTooLarge
 	}
@@ -140,14 +155,8 @@ func (s *Store) Save(raw []byte, envelopeFrom string, envelopeTo []string, remot
 	}
 	now := time.Now().UTC()
 	id := fmt.Sprintf("%d-%s.eml", now.UnixNano(), randomHex(8))
-	received := "with ESMTP"
-	if tlsUsed {
-		received = "with ESMTPS"
-	}
 	var b bytes.Buffer
-	fmt.Fprintf(&b, "Received: from %s ([%s]) by %s %s id %s; %s\r\n",
-		headerSafe(helo), headerSafe(remote), headerSafe(domain), received, id,
-		now.Format(time.RFC1123Z))
+	fmt.Fprintf(&b, "Received: %s id %s; %s\r\n", received, id, now.Format(time.RFC1123Z))
 	fmt.Fprintf(&b, "X-Mira-Envelope-From: <%s>\r\n", headerSafe(envelopeFrom))
 	for _, to := range envelopeTo {
 		fmt.Fprintf(&b, "X-Mira-Envelope-To: <%s>\r\n", headerSafe(to))

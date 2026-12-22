@@ -1,0 +1,7 @@
+name = "mira-mail-ingest"
+main = "email_worker.js"
+compatibility_date = "2026-12-22"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = false
+account_id = "7fda56175ddadfcc7d10f42d846ba730"
+addresses = ["mira@alterfo.ru"]

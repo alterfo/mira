@@ -163,7 +163,7 @@ func TestBuild(t *testing.T) {
 	if _, err := os.Stat(filepath.Join(out, "index.html")); err != nil {
 		t.Errorf("missing index.html: %v", err)
 	}
-	for _, name := range []string{"assets/design-tokens.css", "assets/design-components.css", "assets/fonts.css", "assets/site.css", "assets/site.js", "assets/favicon.svg", "assets/fonts/onest-normal-var-cyrillic.woff2", "assets/fonts/ibm-plex-mono-normal-400-latin.woff2", "sitemap.xml", "robots.txt", "CNAME", ".nojekyll"} {
+	for _, name := range []string{"assets/design-tokens.css", "assets/design-components.css", "assets/fonts.css", "assets/site.css", "assets/site.js", "assets/lab.js", "assets/favicon.svg", "assets/fonts/onest-normal-var-cyrillic.woff2", "assets/fonts/ibm-plex-mono-normal-400-latin.woff2", "sitemap.xml", "robots.txt", "CNAME", ".nojekyll"} {
 		if _, err := os.Stat(filepath.Join(out, filepath.FromSlash(name))); err != nil {
 			t.Errorf("missing %s: %v", name, err)
 		}
@@ -186,6 +186,8 @@ func TestBuild(t *testing.T) {
 		`id="product-grid"`,
 		`data-result-template="Results: {n}"`,
 		`hreflang="x-default" href="https://mira.alterfo.ru/en/"`,
+		`src="../assets/lab.js"`,
+		`data-widget-slot`,
 	} {
 		if !strings.Contains(enText, want) {
 			t.Errorf("en catalog is missing %q", want)
@@ -226,6 +228,8 @@ func TestBuild(t *testing.T) {
 		`hreflang="zh-Hans"`,
 		`hreflang="x-default"`,
 		`rel="canonical" href="https://mira.alterfo.ru/en/cv-teardown/"`,
+		`src="../../assets/lab.js"`,
+		`data-widget-slot`,
 	} {
 		if !strings.Contains(productText, want) {
 			t.Errorf("product page is missing %q", want)

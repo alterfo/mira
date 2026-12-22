@@ -19,6 +19,7 @@
   <link rel="stylesheet" href="{{.Root}}assets/site.css">
   <link rel="icon" href="{{.Root}}assets/favicon.svg" type="image/svg+xml">
   <script defer src="{{.Root}}assets/site.js"></script>
+  <script defer src="{{.Root}}assets/lab.js"></script>
 </head>
 <body class="{{if .IsCatalog}}page-home{{else}}page-product{{end}}">
 <a class="skip-link" href="#main">{{.UI.Skip}}</a>
@@ -176,6 +177,10 @@
   </section>
   {{end}}
 </main>
+
+<div class="widget-section" data-widget-slot hidden>
+  <div class="wrap widget-list" data-widget-list></div>
+</div>
 
 <footer class="site-footer">
   <div class="wrap footer-grid">

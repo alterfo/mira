@@ -10,20 +10,23 @@ import (
 	"net/http"
 	"os"
 	"os/signal"
+	"path/filepath"
+	"strings"
 	"syscall"
 	"time"
 )
 
 type options struct {
-	SMTPAddr   string
-	WebAddr    string
-	MailDir    string
-	Domain     string
-	LocalPart  string
-	CertFile   string
-	KeyFile    string
-	MaxBytesMB int64
-	QuotaMB    int64
+	SMTPAddr        string
+	WebAddr         string
+	MailDir         string
+	Domain          string
+	LocalPart       string
+	CertFile        string
+	KeyFile         string
+	IngestTokenFile string
+	MaxBytesMB      int64
+	QuotaMB         int64
 }
 
 func envDefault(name, fallback string) string {
@@ -42,6 +45,7 @@ func main() {
 	flag.StringVar(&opt.LocalPart, "local", "mira", "accepted local part")
 	flag.StringVar(&opt.CertFile, "cert", envDefault("MIRA_MAIL_CERT", ""), "TLS certificate file")
 	flag.StringVar(&opt.KeyFile, "key", envDefault("MIRA_MAIL_KEY", ""), "TLS key file")
+	flag.StringVar(&opt.IngestTokenFile, "ingest-token-file", envDefault("MIRA_MAIL_INGEST_TOKEN_FILE", ""), "Bearer token file for Cloudflare ingest")
 	flag.Int64Var(&opt.MaxBytesMB, "max-mb", 10, "maximum message size in MiB")
 	flag.Int64Var(&opt.QuotaMB, "quota-mb", 250, "mailbox storage quota in MiB")
 	flag.Parse()
@@ -61,6 +65,26 @@ func run(opt options) error {
 	store.QuotaBytes = opt.QuotaMB * 1024 * 1024
 	if err := store.Init(); err != nil {
 		return err
+	}
+	widgets := newWidgetStore(filepath.Join(opt.MailDir, "widgets.json"))
+	if err := widgets.Init(); err != nil {
+		return err
+	}
+	defer func() {
+		if err := widgets.Close(); err != nil {
+			log.Printf("widgets close: %v", err)
+		}
+	}()
+	ingestToken := ""
+	if opt.IngestTokenFile != "" {
+		data, err := os.ReadFile(opt.IngestTokenFile)
+		if err != nil {
+			return err
+		}
+		ingestToken = strings.TrimSpace(string(data))
+		if len(ingestToken) < 32 {
+			return errors.New("ingest token must be at least 32 characters")
+		}
 	}
 
 	var tlsConfig *tls.Config
@@ -95,8 +119,12 @@ func run(opt options) error {
 		TLSConfig: tlsConfig, MaxBytes: store.MaxBytes, Timeout: time.Minute, MaxConns: 50,
 		Logf: log.Printf,
 	}
+	web := newMailWeb(store)
+	web.ingestToken = ingestToken
+	web.accepts = smtpServer.accepts
+	web.widgets = widgets
 	webServer := &http.Server{
-		Handler:           newMailWeb(store).Handler(),
+		Handler:           web.Handler(),
 		ReadHeaderTimeout: 10 * time.Second,
 		IdleTimeout:       60 * time.Second,
 	}

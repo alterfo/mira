@@ -436,7 +436,7 @@ func copyAssets(root, out string) error {
 	if err := os.MkdirAll(dir, 0o755); err != nil {
 		return err
 	}
-	for _, name := range []string{"design-tokens.css", "design-components.css", "fonts.css", "site.css", "site.js", "favicon.svg"} {
+	for _, name := range []string{"design-tokens.css", "design-components.css", "fonts.css", "site.css", "site.js", "lab.js", "favicon.svg"} {
 		if err := copyFile(filepath.Join(root, "web", "assets", name), filepath.Join(dir, name)); err != nil {
 			return err
 		}

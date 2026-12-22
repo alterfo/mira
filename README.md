@@ -4,14 +4,14 @@ Mira is one static catalogue of 100 small, fixed-scope services.
 
 - Languages: English, Simplified Chinese, Turkish.
 - Pages: one catalogue and 100 product pages per language.
-- Design: one shared template, type scale, palette, and component set.
+- Design: the shared alterfo BDUI token and component system.
 - Navigation: language, then product. Categories are filters, not separate routes.
 - Price: CNY only, shown as ¥ and CNY. The order path uses Alipay.
 - Hosting: static files in `docs/`, served by GitHub Pages.
-- Mailbox: `mira@alterfo.ru`, a receive-only service documented in [cmd/mail](cmd/mail/README.md).
+- Mailbox: the receive-only service for `mira@alterfo.ru` is prepared and documented in [cmd/mail](cmd/mail/README.md). DNS activation is pending.
 
 The catalogue is the product. There are no per-product subdomains, accounts, or website backend.
-The separate receive-only mail service runs on the shared FreeBSD VPS.
+The separate receive-only mail service is prepared on the shared FreeBSD VPS. The public site keeps its current working order address until an external message is stored in the mailbox.
 
 ## Routes
 
@@ -65,12 +65,13 @@ The normal build needs no network and no model. Machine translations should stil
 
 ## Design system
 
-The shared visual language lives in `web/assets/site.css` and `web/page.html`.
+Mira consumes the shared alterfo design system. Do not add product-local colour, type, spacing, grid or radius tokens.
 
-- Warm paper background, dark ink, one brick-red accent, dark green rules band.
-- Manrope for display and UI, Source Sans 3 for body copy, local WOFF2 files only.
-- Editorial index-card grid with tabular indexes, 1px rules, and no card chrome.
-- One type scale, spacing scale, button, chip, price block, checklist, and footer across all pages.
+- `web/assets/design-tokens.css` and `web/assets/design-components.css` are copies of the generated `dist/` files from `~/dev/system/design-system`.
+- `web/assets/fonts.css` and the six WOFF2 files are copies of its self-hosted Onest and IBM Plex Mono assets.
+- The `<html>` element sets `data-theme="light"` and `data-accent="mira"`. The Mira accent is derived once from `#b23c26` with `cmd/accent`.
+- Shared components supply buttons, eyebrow labels, leads, tags, fields, inputs, cards, notices, and icon tiles. Product CSS supplies only the Mira layout and catalogue-specific blocks.
+- The fixed grid is 12 columns, 24px gutter, 24px margin, and 1200px maximum. Radius uses the fixed 10-step token scale.
 - Search and category filters work without a framework. Without JavaScript, all 100 products stay visible.
 - No external CDN, tracking script, or web font request.
 
@@ -87,6 +88,17 @@ The `https://alterfo.github.io/mira/` preview URL redirects to production.
 The mailbox, SMTP service, web inbox, DNS records, and VPS runbook live in [cmd/mail](cmd/mail/README.md).
 The website itself remains static and reads the order address from `data/site.json`.
 
+## Widget lab
+
+The admin at `https://mail.alterfo.ru/lab/` uses the existing mail Basic Auth.
+It creates and edits text widgets, assigns a page and locale, sets the A/B weight, and shows views, clicks and CTR.
+State persists in `/var/db/mira-mail/widgets.json`.
+
+Every generated page contains a hidden widget slot and `assets/lab.js`.
+On `mira.alterfo.ru` the loader calls `https://mail.alterfo.ru/api/widget/assign`; a CTA click posts to `/api/widget/click`.
+The API returns plain text and a validated link, never HTML.
+`/api/widget/*` is the only public widget route and bypasses mail Basic Auth; `/lab/` stays protected.
+
 ## Fonts
 
-Manrope and Source Sans 3 are distributed under the SIL Open Font License. The WOFF2 files were copied from the existing alterfo site assets.
+Onest and IBM Plex Mono are distributed under the SIL Open Font License. The WOFF2 files are copied from the shared design system.

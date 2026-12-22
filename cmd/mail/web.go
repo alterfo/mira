@@ -1,17 +1,23 @@
 package main
 
 import (
+	"crypto/subtle"
+	"encoding/base64"
 	"encoding/json"
 	"errors"
 	"fmt"
 	"html/template"
+	"io"
 	"net/http"
 	"strings"
 	"time"
 )
 
 type mailWeb struct {
-	store *Store
+	store       *Store
+	ingestToken string
+	accepts     func(string) bool
+	widgets     *widgetStore
 }
 
 type messageView struct {
@@ -47,7 +53,16 @@ func (w *mailWeb) Handler() http.Handler {
 	mux.HandleFunc("/message/", w.message)
 	mux.HandleFunc("/api/messages", w.apiMessages)
 	mux.HandleFunc("/api/message", w.apiMessage)
+	mux.HandleFunc("/api/inbound", w.apiInbound)
 	mux.HandleFunc("/healthz", w.health)
+	if w.widgets != nil {
+		mux.HandleFunc("/lab", func(rw http.ResponseWriter, r *http.Request) {
+			http.Redirect(rw, r, "/lab/", http.StatusMovedPermanently)
+		})
+		mux.HandleFunc("/lab/", w.labIndex)
+		mux.HandleFunc("/api/widget/assign", w.widgetAssign)
+		mux.HandleFunc("/api/widget/click", w.widgetClick)
+	}
 	return securityHeaders(mux)
 }
 
@@ -147,6 +162,66 @@ func (w *mailWeb) apiMessage(rw http.ResponseWriter, r *http.Request) {
 		return
 	}
 	writeJSON(rw, detail)
+}
+
+func (w *mailWeb) apiInbound(rw http.ResponseWriter, r *http.Request) {
+	if r.Method != http.MethodPost {
+		rw.Header().Set("Allow", "POST")
+		writeJSONError(rw, http.StatusMethodNotAllowed, "method not allowed")
+		return
+	}
+	auth := r.Header.Get("Authorization")
+	if w.ingestToken == "" || !strings.HasPrefix(auth, "Bearer ") ||
+		subtle.ConstantTimeCompare([]byte(strings.TrimPrefix(auth, "Bearer ")), []byte(w.ingestToken)) != 1 {
+		rw.Header().Set("WWW-Authenticate", "Bearer")
+		writeJSONError(rw, http.StatusUnauthorized, "unauthorized")
+		return
+	}
+	maxBody := int64(base64.StdEncoding.EncodedLen(int(w.store.MaxBytes))) + 64<<10
+	body := http.MaxBytesReader(rw, r.Body, maxBody)
+	var req struct {
+		From string `json:"from"`
+		To   string `json:"to"`
+		Raw  string `json:"raw"`
+	}
+	decoder := json.NewDecoder(body)
+	decoder.DisallowUnknownFields()
+	if err := decoder.Decode(&req); err != nil {
+		var maxErr *http.MaxBytesError
+		if errors.As(err, &maxErr) {
+			writeJSONError(rw, http.StatusRequestEntityTooLarge, "request too large")
+			return
+		}
+		writeJSONError(rw, http.StatusBadRequest, "invalid payload")
+		return
+	}
+	if err := decoder.Decode(new(struct{})); !errors.Is(err, io.EOF) {
+		writeJSONError(rw, http.StatusBadRequest, "invalid payload")
+		return
+	}
+	if req.Raw == "" || w.accepts == nil || !w.accepts(req.To) {
+		writeJSONError(rw, http.StatusBadRequest, "invalid recipient")
+		return
+	}
+	raw, err := base64.StdEncoding.DecodeString(req.Raw)
+	if err != nil {
+		writeJSONError(rw, http.StatusBadRequest, "invalid payload")
+		return
+	}
+	id, err := w.store.SaveCloudflare(raw, req.From, []string{req.To})
+	if err != nil {
+		if errors.Is(err, errMessageTooLarge) {
+			writeJSONError(rw, http.StatusRequestEntityTooLarge, "message too large")
+			return
+		}
+		if errors.Is(err, errMailboxFull) {
+			writeJSONError(rw, http.StatusInsufficientStorage, "mailbox full")
+			return
+		}
+		writeJSONError(rw, http.StatusInternalServerError, "mailbox unavailable")
+		return
+	}
+	writeJSON(rw, map[string]string{"id": id})
 }
 
 func (w *mailWeb) health(rw http.ResponseWriter, r *http.Request) {
