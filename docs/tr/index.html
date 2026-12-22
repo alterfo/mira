@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr">
+<html lang="tr" data-theme="light" data-accent="mira">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,6 +16,9 @@
   <meta property="og:title" content="Mira — 100 küçük hizmet, yuan cinsinden sabit fiyat">
   <meta property="og:description" content="İş arama, kod, doküman, veri, araştırma ve operasyon için 100 sabit kapsamlı hizmet. Fiyatlar yuan cinsinden, ödeme Alipay ile.">
   <meta property="og:url" content="https://mira.alterfo.ru/tr/">
+  <link rel="stylesheet" href="../assets/design-tokens.css">
+  <link rel="stylesheet" href="../assets/fonts.css">
+  <link rel="stylesheet" href="../assets/design-components.css">
   <link rel="stylesheet" href="../assets/site.css">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <script defer src="../assets/site.js"></script>
@@ -45,11 +48,11 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">Mira · 100 küçük hizmet</p>
+        <p class="ds-eyebrow">Mira · 100 küçük hizmet</p>
         <h1 id="hero-title">100 küçük hizmet. <span class="hero-accent">Birini seç.</span></h1>
-        <p class="hero-lede">İş arama, kod incelemesi, doküman, veri, araştırma ve operasyon. Tek tasarım sistemi. Yuan cinsinden tek fiyat.</p>
+        <p class="hero-lede ds-lead ds-lead--lg">İş arama, kod incelemesi, doküman, veri, araştırma ve operasyon. Tek tasarım sistemi. Yuan cinsinden tek fiyat.</p>
         <div class="hero-actions">
-          <a class="button" href="#products">Kataloğa bak</a>
+          <a class="ds-btn ds-btn--primary" href="#products">Kataloğa bak</a>
           <a class="text-link" href="#how">Nasıl çalışır</a>
         </div>
       </div>
@@ -226,20 +229,20 @@
 
       <div class="catalog-block">
         <div class="section-heading">
-          <p class="eyebrow">Kategoriler</p>
+          <p class="ds-eyebrow">Kategoriler</p>
           <h2 id="all-title">100 hizmetin tamamı</h2>
           <p class="section-lede">Sabit kapsam. Açık fiyat. Görüşme yok.</p>
         </div>
         <div class="filter-bar">
-          <label class="search-field">
-            <span class="filter-label">Hizmet ara</span>
-            <input id="search" type="search" placeholder="Ad veya ihtiyaca göre ara" autocomplete="off" hidden>
+          <label class="search-field ds-field" for="search">
+            <span class="ds-label">Hizmet ara</span>
+            <input id="search" class="ds-input" type="search" placeholder="Ad veya ihtiyaca göre ara" autocomplete="off" hidden>
           </label>
-          <div class="filter-group">
-            <span class="filter-label">Kategoriler</span>
+          <div class="filter-group ds-field">
+            <span class="ds-label">Kategoriler</span>
             <div class="chips" role="group" aria-label="Kategoriler">
-              <button class="chip" type="button" data-filter="all" aria-pressed="true">Tümü</button>
-              <button class="chip" type="button" data-filter="career" aria-pressed="false">İş arama <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="growth" aria-pressed="false">Kariyer gelişimi <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="code" aria-pressed="false">Kod incelemesi <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="docs" aria-pressed="false">Teknik yazım <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="data" aria-pressed="false">Veri ve tablolar <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="research" aria-pressed="false">Araştırma <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="web" aria-pressed="false">Web ve SEO <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="ops" aria-pressed="false">İş operasyonları <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="sales" aria-pressed="false">Satış ve destek <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="learn" aria-pressed="false">Öğrenme ve planlama <span class="chip-count">10</span></button>
+              <button class="chip ds-tag ds-tag--muted" type="button" data-filter="all" aria-pressed="true">Tümü</button>
+              <button class="chip ds-tag ds-tag--muted" type="button" data-filter="career" aria-pressed="false">İş arama <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="growth" aria-pressed="false">Kariyer gelişimi <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="code" aria-pressed="false">Kod incelemesi <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="docs" aria-pressed="false">Teknik yazım <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="data" aria-pressed="false">Veri ve tablolar <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="research" aria-pressed="false">Araştırma <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="web" aria-pressed="false">Web ve SEO <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="ops" aria-pressed="false">İş operasyonları <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="sales" aria-pressed="false">Satış ve destek <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="learn" aria-pressed="false">Öğrenme ve planlama <span class="chip-count">10</span></button>
             </div>
           </div>
           <p class="result-count" id="result-count" role="status" aria-live="polite">Sonuç: 100</p>

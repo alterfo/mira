@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html lang="zh-Hans" data-theme="light" data-accent="mira">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,6 +16,9 @@
   <meta property="og:title" content="Mira — 100 个小服务，人民币定价">
   <meta property="og:description" content="从 100 个范围清楚的小服务里选择：求职、代码、文档、数据、研究和运营。人民币定价，支付宝付款。">
   <meta property="og:url" content="https://mira.alterfo.ru/zh/">
+  <link rel="stylesheet" href="../assets/design-tokens.css">
+  <link rel="stylesheet" href="../assets/fonts.css">
+  <link rel="stylesheet" href="../assets/design-components.css">
   <link rel="stylesheet" href="../assets/site.css">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <script defer src="../assets/site.js"></script>
@@ -45,11 +48,11 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">Mira · 100 个小服务</p>
+        <p class="ds-eyebrow">Mira · 100 个小服务</p>
         <h1 id="hero-title">100 个小服务。 <span class="hero-accent">挑一个。</span></h1>
-        <p class="hero-lede">求职、代码审查、文档、数据、研究和运营。一个设计系统，一个人民币价格。</p>
+        <p class="hero-lede ds-lead ds-lead--lg">求职、代码审查、文档、数据、研究和运营。一个设计系统，一个人民币价格。</p>
         <div class="hero-actions">
-          <a class="button" href="#products">查看目录</a>
+          <a class="ds-btn ds-btn--primary" href="#products">查看目录</a>
           <a class="text-link" href="#how">怎么进行</a>
         </div>
       </div>
@@ -226,20 +229,20 @@
 
       <div class="catalog-block">
         <div class="section-heading">
-          <p class="eyebrow">分类</p>
+          <p class="ds-eyebrow">分类</p>
           <h2 id="all-title">全部 100 个服务</h2>
           <p class="section-lede">范围固定。价格公开。不用通话。</p>
         </div>
         <div class="filter-bar">
-          <label class="search-field">
-            <span class="filter-label">搜索服务</span>
-            <input id="search" type="search" placeholder="按名称或需求搜索" autocomplete="off" hidden>
+          <label class="search-field ds-field" for="search">
+            <span class="ds-label">搜索服务</span>
+            <input id="search" class="ds-input" type="search" placeholder="按名称或需求搜索" autocomplete="off" hidden>
           </label>
-          <div class="filter-group">
-            <span class="filter-label">分类</span>
+          <div class="filter-group ds-field">
+            <span class="ds-label">分类</span>
             <div class="chips" role="group" aria-label="分类">
-              <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
-              <button class="chip" type="button" data-filter="career" aria-pressed="false">求职 <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="growth" aria-pressed="false">职业发展 <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="code" aria-pressed="false">代码审查 <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="docs" aria-pressed="false">技术写作 <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="data" aria-pressed="false">数据与表格 <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="research" aria-pressed="false">研究 <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="web" aria-pressed="false">网站与 SEO <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="ops" aria-pressed="false">业务运营 <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="sales" aria-pressed="false">销售与客服 <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="learn" aria-pressed="false">学习与规划 <span class="chip-count">10</span></button>
+              <button class="chip ds-tag ds-tag--muted" type="button" data-filter="all" aria-pressed="true">全部</button>
+              <button class="chip ds-tag ds-tag--muted" type="button" data-filter="career" aria-pressed="false">求职 <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="growth" aria-pressed="false">职业发展 <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="code" aria-pressed="false">代码审查 <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="docs" aria-pressed="false">技术写作 <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="data" aria-pressed="false">数据与表格 <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="research" aria-pressed="false">研究 <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="web" aria-pressed="false">网站与 SEO <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="ops" aria-pressed="false">业务运营 <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="sales" aria-pressed="false">销售与客服 <span class="chip-count">10</span></button><button class="chip ds-tag ds-tag--muted" type="button" data-filter="learn" aria-pressed="false">学习与规划 <span class="chip-count">10</span></button>
             </div>
           </div>
           <p class="result-count" id="result-count" role="status" aria-live="polite">结果：100</p>

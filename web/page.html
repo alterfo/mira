@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{.Locale.HTMLLang}}">
+<html lang="{{.Locale.HTMLLang}}" data-theme="light" data-accent="mira">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,6 +13,9 @@
   <meta property="og:title" content="{{.PageTitle}}">
   <meta property="og:description" content="{{.Description}}">
   <meta property="og:url" content="{{.Canonical}}">
+  <link rel="stylesheet" href="{{.Root}}assets/design-tokens.css">
+  <link rel="stylesheet" href="{{.Root}}assets/fonts.css">
+  <link rel="stylesheet" href="{{.Root}}assets/design-components.css">
   <link rel="stylesheet" href="{{.Root}}assets/site.css">
   <link rel="icon" href="{{.Root}}assets/favicon.svg" type="image/svg+xml">
   <script defer src="{{.Root}}assets/site.js"></script>
@@ -42,11 +45,11 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">{{.UI.HomeKicker}}</p>
+        <p class="ds-eyebrow">{{.UI.HomeKicker}}</p>
         <h1 id="hero-title">{{.UI.HomeHeadline}} <span class="hero-accent">{{.UI.HomeAccent}}</span></h1>
-        <p class="hero-lede">{{.UI.HomeLede}}</p>
+        <p class="hero-lede ds-lead ds-lead--lg">{{.UI.HomeLede}}</p>
         <div class="hero-actions">
-          <a class="button" href="#products">{{.UI.HomeCta}}</a>
+          <a class="ds-btn ds-btn--primary" href="#products">{{.UI.HomeCta}}</a>
           <a class="text-link" href="#how">{{.UI.HomeHow}}</a>
         </div>
       </div>
@@ -73,20 +76,20 @@
 
       <div class="catalog-block">
         <div class="section-heading">
-          <p class="eyebrow">{{.UI.CategoriesLabel}}</p>
+          <p class="ds-eyebrow">{{.UI.CategoriesLabel}}</p>
           <h2 id="all-title">{{.UI.AllTitle}}</h2>
           <p class="section-lede">{{.UI.AllSub}}</p>
         </div>
         <div class="filter-bar">
-          <label class="search-field">
-            <span class="filter-label">{{.UI.SearchLabel}}</span>
-            <input id="search" type="search" placeholder="{{.UI.SearchPlaceholder}}" autocomplete="off" hidden>
+          <label class="search-field ds-field" for="search">
+            <span class="ds-label">{{.UI.SearchLabel}}</span>
+            <input id="search" class="ds-input" type="search" placeholder="{{.UI.SearchPlaceholder}}" autocomplete="off" hidden>
           </label>
-          <div class="filter-group">
-            <span class="filter-label">{{.UI.CategoriesLabel}}</span>
+          <div class="filter-group ds-field">
+            <span class="ds-label">{{.UI.CategoriesLabel}}</span>
             <div class="chips" role="group" aria-label="{{.UI.CategoriesLabel}}">
-              <button class="chip" type="button" data-filter="all" aria-pressed="true">{{.UI.AllCategories}}</button>
-              {{range .Categories}}<button class="chip" type="button" data-filter="{{.ID}}" aria-pressed="false">{{.Label}} <span class="chip-count">{{.Count}}</span></button>{{end}}
+              <button class="chip ds-tag ds-tag--muted" type="button" data-filter="all" aria-pressed="true">{{.UI.AllCategories}}</button>
+              {{range .Categories}}<button class="chip ds-tag ds-tag--muted" type="button" data-filter="{{.ID}}" aria-pressed="false">{{.Label}} <span class="chip-count">{{.Count}}</span></button>{{end}}
             </div>
           </div>
           <p class="result-count" id="result-count" role="status" aria-live="polite">{{.ResultText}}</p>
@@ -103,7 +106,7 @@
     <div class="wrap product-wrap">
       <a class="back" href="{{.Root}}{{.Locale.Code}}/">{{.UI.Back}} <span aria-hidden="true">←</span></a>
       <header class="product-head">
-        <p class="eyebrow">{{.Product.CategoryLabel}} <span class="slash">/</span> {{.Product.Index}}</p>
+        <p class="ds-eyebrow">{{.Product.CategoryLabel}} <span class="slash">/</span> {{.Product.Index}}</p>
         <h1>{{.Product.Title}}</h1>
         <p class="product-summary">{{.Product.Summary}}</p>
         <div class="product-terms">
@@ -117,7 +120,7 @@
           </div>
         </div>
         <div class="hero-actions">
-          <a class="button" href="{{.Product.Mailto}}">{{.UI.OrderCta}}</a>
+          <a class="ds-btn ds-btn--primary" href="{{.Product.Mailto}}">{{.UI.OrderCta}}</a>
         </div>
         <p class="order-note">{{.UI.OrderNote}}</p>
       </header>

@@ -163,7 +163,7 @@ func TestBuild(t *testing.T) {
 	if _, err := os.Stat(filepath.Join(out, "index.html")); err != nil {
 		t.Errorf("missing index.html: %v", err)
 	}
-	for _, name := range []string{"assets/site.css", "assets/site.js", "assets/favicon.svg", "assets/fonts/source-sans-3-latin.woff2", "assets/fonts/manrope-latin-ext.woff2", "sitemap.xml", "robots.txt", "CNAME", ".nojekyll"} {
+	for _, name := range []string{"assets/design-tokens.css", "assets/design-components.css", "assets/fonts.css", "assets/site.css", "assets/site.js", "assets/favicon.svg", "assets/fonts/onest-normal-var-cyrillic.woff2", "assets/fonts/ibm-plex-mono-normal-400-latin.woff2", "sitemap.xml", "robots.txt", "CNAME", ".nojekyll"} {
 		if _, err := os.Stat(filepath.Join(out, filepath.FromSlash(name))); err != nil {
 			t.Errorf("missing %s: %v", name, err)
 		}
@@ -175,8 +175,11 @@ func TestBuild(t *testing.T) {
 	}
 	enText := string(enIndex)
 	for _, want := range []string{
-		`<html lang="en">`,
+		`<html lang="en" data-theme="light" data-accent="mira">`,
 		`href="../assets/site.css"`,
+		`href="../assets/design-tokens.css"`,
+		`href="../assets/design-components.css"`,
+		`class="ds-btn ds-btn--primary"`,
 		"Results: 100",
 		`href="../en/cv-teardown/"`,
 		`data-filter="all"`,
@@ -195,14 +198,14 @@ func TestBuild(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if !strings.Contains(string(zhIndex), `<html lang="zh-Hans">`) {
+	if !strings.Contains(string(zhIndex), `<html lang="zh-Hans" data-theme="light" data-accent="mira">`) {
 		t.Error("zh catalog has the wrong html lang")
 	}
 	trIndex, err := os.ReadFile(filepath.Join(out, "tr", "index.html"))
 	if err != nil {
 		t.Fatal(err)
 	}
-	if !strings.Contains(string(trIndex), `<html lang="tr">`) {
+	if !strings.Contains(string(trIndex), `<html lang="tr" data-theme="light" data-accent="mira">`) {
 		t.Error("tr catalog has the wrong html lang")
 	}
 
@@ -213,7 +216,7 @@ func TestBuild(t *testing.T) {
 	}
 	productText := string(product)
 	for _, want := range []string{
-		`<html lang="en">`,
+		`<html lang="en" data-theme="light" data-accent="mira">`,
 		"One-job CV teardown",
 		"¥299",
 		"CNY",

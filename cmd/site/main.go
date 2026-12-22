@@ -436,7 +436,7 @@ func copyAssets(root, out string) error {
 	if err := os.MkdirAll(dir, 0o755); err != nil {
 		return err
 	}
-	for _, name := range []string{"site.css", "site.js", "favicon.svg"} {
+	for _, name := range []string{"design-tokens.css", "design-components.css", "fonts.css", "site.css", "site.js", "favicon.svg"} {
 		if err := copyFile(filepath.Join(root, "web", "assets", name), filepath.Join(dir, name)); err != nil {
 			return err
 		}
@@ -469,34 +469,34 @@ func copyFile(src, dst string) error {
 }
 
 const chooserPage = `<!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light" data-accent="mira">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mira — 100 small services</title>
   <meta name="description" content="Mira — 100 small services. Choose a language.">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/design-tokens.css">
+  <link rel="stylesheet" href="./assets/fonts.css">
+  <link rel="stylesheet" href="./assets/design-components.css">
   <style>
-    *{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f5f0e5;color:#18211c;font:20px/1.5 ui-sans-serif,system-ui,sans-serif}
-    main{width:min(40rem,calc(100% - 2.5rem));padding:2rem 0}
-    .eyebrow{margin:0 0 1.5rem;font:600 12px/1.3 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#a13b27}
-    h1{margin:0 0 .6rem;font-size:clamp(2.8rem,8vw,5.5rem);line-height:.95;letter-spacing:-.04em}
-    p{margin:0 0 1.4rem;color:#525a55}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--text);font:18px/1.5 var(--font-body)}
+    main{width:min(40rem,calc(100% - 2 * var(--grid-margin)));padding:2rem 0}
+    h1{margin:0 0 .6rem;font-size:clamp(var(--text-3xl),8vw,var(--text-6xl));line-height:.95;letter-spacing:-.04em}
+    p{margin:0 0 1.4rem}
     ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
-    a{display:flex;justify-content:space-between;padding:.7rem .8rem;border-top:1px solid #bdb4a4;color:#18211c;text-decoration:none;font-weight:650}
-    a:hover{background:#e9dfcf;color:#8f2f1d}
-    a:after{content:"→";font-weight:400}
+    a:after{content:"→";font-weight:400;margin-left:auto}
   </style>
 </head>
 <body>
 <main>
-  <p class="eyebrow">Mira · 100 small services</p>
+  <p class="ds-eyebrow">Mira · 100 small services</p>
   <h1>Choose a language.</h1>
-  <p>One catalog. Three languages. Prices in CNY. Payment by Alipay.</p>
+  <p class="ds-lead">One catalog. Three languages. Prices in CNY. Payment by Alipay.</p>
   <ul>
-    <li><a href="./en/" lang="en">English</a></li>
-    <li><a href="./zh/" lang="zh-Hans">简体中文</a></li>
-    <li><a href="./tr/" lang="tr">Türkçe</a></li>
+    <li><a class="ds-btn ds-btn--ghost ds-btn--block" href="./en/" lang="en">English</a></li>
+    <li><a class="ds-btn ds-btn--ghost ds-btn--block" href="./zh/" lang="zh-Hans">简体中文</a></li>
+    <li><a class="ds-btn ds-btn--ghost ds-btn--block" href="./tr/" lang="tr">Türkçe</a></li>
   </ul>
   <script>
     (function () {
